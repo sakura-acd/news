@@ -1,5 +1,585 @@
 [
   {
+    "id": "091f66366d416db19642",
+    "title": "Japan says Mynaportal breach may expose data from unfinished applications - Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS05KdFRZLW1iYXNqeUxudXRjYVlNOFY5c1ZmSzFlN0diNmQ2UndqVFZkeVFOcmlWSGd1bXB6QVV0Y2hhVWRCMWFRYi1SbDd5c19rNjZUeWd1VFZnaTZZb25iLWo5TUROMmtqMW1ZYmpvVU84Sm5xQ1ZwWDBMOUNaS1YzN3VSeDFoc2lYQm1wSk9RVEd5NUZYejRIN0VtVlpDQzNr?oc=5",
+    "source": "Startup Fortune",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T16:52:34+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOS05KdFRZLW1iYXNqeUxudXRjYVlNOFY5c1ZmSzFlN0diNmQ2UndqVFZkeVFOcmlWSGd1bXB6QVV0Y2hhVWRCMWFRYi1SbDd5c19rNjZUeWd1VFZnaTZZb25iLWo5TUROMmtqMW1ZYmpvVU84Sm5xQ1ZwWDBMOUNaS1YzN3VSeDFoc2lYQm1wSk9RVEd5NUZYejRIN0VtVlpDQzNr?oc=5\" target=\"_blank\">Japan says Mynaportal breach may expose data from unfinished applications</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Startup Fortune</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "274670c546aa75e50480",
+    "title": "Iberia cyberattack exposes passenger data in lost luggage system breach - Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5",
+    "source": "Euronews.com",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T16:26:28+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5\" target=\"_blank\">Iberia cyberattack exposes passenger data in lost luggage system breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "fab55390cf6b00069748",
+    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea - Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5",
+    "source": "Al Jazeera",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T16:09:58+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5\" target=\"_blank\">Suspected AI hack compromises data of 860,000 travellers to South Korea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "f8de96b37d6215689376",
+    "title": "Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth - Snopes",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xUVctcXlhcXNtalVWTWtRNGJfMHBmOUY3c2o0UlBlNlhYclZvSUR0Y2YwbE0yRlRsR2lVRUxFV3VtdlN3UmFCT3prUzhlSTlUVFpmbi1CUUJLcjNhYWVpUXpWdTJmSmgxZ3Vka2M1NA?oc=5",
+    "source": "Snopes",
+    "category": "Fact Check",
+    "published_at": "2026-12-25T16:02:36+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9xUVctcXlhcXNtalVWTWtRNGJfMHBmOUY3c2o0UlBlNlhYclZvSUR0Y2YwbE0yRlRsR2lVRUxFV3VtdlN3UmFCT3prUzhlSTlUVFpmbi1CUUJLcjNhYWVpUXpWdTJmSmgxZ3Vka2M1NA?oc=5\" target=\"_blank\">Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Snopes</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "007d9f528c9db3bf6646",
+    "title": "The hijacking of AI regulation - Washington Examiner",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTBTOWhodnJVbTdYbnFLcUZkY3lRTUxOUll2ZVJDN3JQaGhYY09wdFQ0WDFQaDBGaHVqTzA0cHVnS0d4R1VPQnlJQ3RtMWMtSzNrcjJCOXRHZ0w0Q3Z6ak04bVJzTkZBZC1UZkRUOVB1ZGtHZTN6S19aWndJRUpVNHFFbG45WXRMdlVvLW1ET1l2WUltTTJFZEhlMm1QRHZRNXpYT2xQdVZ0ckg3Nk91UVRVdnEtV1VCcE0zTVBB?oc=5",
+    "source": "Washington Examiner",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T16:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTBTOWhodnJVbTdYbnFLcUZkY3lRTUxOUll2ZVJDN3JQaGhYY09wdFQ0WDFQaDBGaHVqTzA0cHVnS0d4R1VPQnlJQ3RtMWMtSzNrcjJCOXRHZ0w0Q3Z6ak04bVJzTkZBZC1UZkRUOVB1ZGtHZTN6S19aWndJRUpVNHFFbG45WXRMdlVvLW1ET1l2WUltTTJFZEhlMm1QRHZRNXpYT2xQdVZ0ckg3Nk91UVRVdnEtV1VCcE0zTVBB?oc=5\" target=\"_blank\">The hijacking of AI regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Washington Examiner</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "e0e3c094aa61908fe25c",
+    "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery] - 9to5Google",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aY3NKM0s2T29PdENOYTlLX2FIMFZFRkhNODhuZHNKakg3OHN0Y05xRkhyMTg5SDRjQ1RNVERvcjg5TlcxV3N1b1V5Sjl2WktBN3FMaTN6NHFZMV8wVzk0RmtlTzFkU2tEOHJKYUFWazhNVWh3Tnc?oc=5",
+    "source": "9to5Google",
+    "category": "Tech News",
+    "published_at": "2026-12-25T15:40:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9aY3NKM0s2T29PdENOYTlLX2FIMFZFRkhNODhuZHNKakg3OHN0Y05xRkhyMTg5SDRjQ1RNVERvcjg5TlcxV3N1b1V5Sjl2WktBN3FMaTN6NHFZMV8wVzk0RmtlTzFkU2tEOHJKYUFWazhNVWh3Tnc?oc=5\" target=\"_blank\">Google shares wallpapers showing off the insides of every Pixel to date [Gallery]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Google</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "e523fcb76d0cecaa1471",
+    "title": "King warns against AI eclipsing ‘light of humanity’ in Christmas speech - Yahoo News UK",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zUkptUHRIT25lM2cycy1Rd0xzT1cyWWhwOXEyME5FYjVkMG95VnRDbFlTM1BLQi1DNE8tcEhPT21TeUNlazlRR1dNNVZNeWd2SDY3Mk5hTndTQ2pIY1RuQy03ZHY3S3M5S3pSc2lYZEFhaE91dkFvTnd5c1g?oc=5",
+    "source": "Yahoo News UK",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T15:13:11+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0zUkptUHRIT25lM2cycy1Rd0xzT1cyWWhwOXEyME5FYjVkMG95VnRDbFlTM1BLQi1DNE8tcEhPT21TeUNlazlRR1dNNVZNeWd2SDY3Mk5hTndTQ2pIY1RuQy03ZHY3S3M5S3pSc2lYZEFhaE91dkFvTnd5c1g?oc=5\" target=\"_blank\">King warns against AI eclipsing ‘light of humanity’ in Christmas speech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News UK</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "4af60096bea27f8396cd",
+    "title": "The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his annual Christmas address.🎄 #NewsForYou - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXRmMHFnZFo5M1VUNDdmamhKQnp4UjVPY3pGVHJKaWZMdEhlVVBUNDFadjhVVnNqM3JmdmZPczlKMEZ0alV1SDcxZmQ2NE9ISF8wUXJZM1BIdHpJTHJDXzN2dEh5eVpUVndkdEJNaGVoWVExRDBTZ2RtR3c4WjZiMkFaT0VYY2ptOEZWTDloTG1SQkotYjlLNmpIZ1Y1bm9GZTljS2hkdnAybk5WWkFock9VMlpGeGhoRmhQMVNMRm5qREpJQkhGX054RVJ3cDhJSTdEOVJGLXVUUWhobENiWEp6dVY?oc=5",
+    "source": "Facebook",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T15:10:49+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXRmMHFnZFo5M1VUNDdmamhKQnp4UjVPY3pGVHJKaWZMdEhlVVBUNDFadjhVVnNqM3JmdmZPczlKMEZ0alV1SDcxZmQ2NE9ISF8wUXJZM1BIdHpJTHJDXzN2dEh5eVpUVndkdEJNaGVoWVExRDBTZ2RtR3c4WjZiMkFaT0VYY2ptOEZWTDloTG1SQkotYjlLNmpIZ1Y1bm9GZTljS2hkdnAybk5WWkFock9VMlpGeGhoRmhQMVNMRm5qREpJQkhGX054RVJ3cDhJSTdEOVJGLXVUUWhobENiWEp6dVY?oc=5\" target=\"_blank\">The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his annual Christmas address.🎄 #NewsForYou</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "186885a49d2bd61655c3",
+    "title": "AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America - Firstpost",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNenNidFBvTnpmZjNvcUtVSUVvb0VVYkxDU0dQLXFOZEtjajEzMGZsNkR3VG04MmhoYzFGY0l1T1pTc2I0bjV3RmFBWURXS3BBWEY0NW9iXzVIS3ZKYW56Vi1BX1k1bDdqTGNmMi1MRjU2cXBfZkMydjk5a1ptd0x2cFRvazZEdFlkY0Z6MTJPdmN1Y0hicnppUmt5V0ZsOEYyekIyOFNMM3BPYldIcElxYktTQm56aW9WeGtxckFvNTByY0czSnJfdkVoSjN3ZVRYTDRZZlVudC1IZmRlaFEyeEZxRE9nTDE1NU1yZXh30gHzAUFVX3lxTE9NV283NzFmNjluN0ZNdXN2bmoyRnh6MVVJWjZreFRScTBScUQwcTdnT2RTeWhySHp2bVZwMFJodW95TG1UUnZvQ2t0dk9rSF9IT1RYZnRSODRRLUV0c3haQjFXYktHdkg4RGFsZ2pfZHdzM0p6alpkcW5kcmhocFZBQXJfMnoxX1Y4SjJncFRMNGtIZUhxRXB0cDhYTU4tV0w3MkRyNmQtU2d5U0l4azA3ajR2TERlMWp2N1BaX2N6bjZqN3JuVjNuMEhRc18zOEJTb21nNTgzTTJQNk1XajJTMHR1UEhRTXRpeDlDXzNBTGZQWQ?oc=5",
+    "source": "Firstpost",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T15:07:08+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNenNidFBvTnpmZjNvcUtVSUVvb0VVYkxDU0dQLXFOZEtjajEzMGZsNkR3VG04MmhoYzFGY0l1T1pTc2I0bjV3RmFBWURXS3BBWEY0NW9iXzVIS3ZKYW56Vi1BX1k1bDdqTGNmMi1MRjU2cXBfZkMydjk5a1ptd0x2cFRvazZEdFlkY0Z6MTJPdmN1Y0hicnppUmt5V0ZsOEYyekIyOFNMM3BPYldIcElxYktTQm56aW9WeGtxckFvNTByY0czSnJfdkVoSjN3ZVRYTDRZZlVudC1IZmRlaFEyeEZxRE9nTDE1NU1yZXh30gHzAUFVX3lxTE9NV283NzFmNjluN0ZNdXN2bmoyRnh6MVVJWjZreFRScTBScUQwcTdnT2RTeWhySHp2bVZwMFJodW95TG1UUnZvQ2t0dk9rSF9IT1RYZnRSODRRLUV0c3haQjFXYktHdkg4RGFsZ2pfZHdzM0p6alpkcW5kcmhocFZBQXJfMnoxX1Y4SjJncFRMNGtIZUhxRXB0cDhYTU4tV0w3MkRyNmQtU2d5U0l4azA3ajR2TERlMWp2N1BaX2N6bjZqN3JuVjNuMEhRc18zOEJTb21nNTgzTTJQNk1XajJTMHR1UEhRTXRpeDlDXzNBTGZQWQ?oc=5\" target=\"_blank\">AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Firstpost</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "bcd0fc2c1c9acc0dce80",
+    "title": "Taco Bell hit with class action lawsuits over data breach - Top Class Actions",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnNGaEEwWktDZVRaLVpzTzQwNDM0ZzFvalNCcVdOa2pucUlnOWZkSlhEMkNidmx2VEx2Zzh2UzRZT0E1b2dmMnEzZkdoYUNFVS1nTzJTNURKLUZCMFpYQUlHZTF5Zm4ySWdERkFNbGNKNmFQeVBlMm5RZFl3Sk82dEN0ZmJFeWx0NkExb0VhbUtiU2RIaDRjMFVWWHZhdw?oc=5",
+    "source": "Top Class Actions",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T15:05:12+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQRnNGaEEwWktDZVRaLVpzTzQwNDM0ZzFvalNCcVdOa2pucUlnOWZkSlhEMkNidmx2VEx2Zzh2UzRZT0E1b2dmMnEzZkdoYUNFVS1nTzJTNURKLUZCMFpYQUlHZTF5Zm4ySWdERkFNbGNKNmFQeVBlMm5RZFl3Sk82dEN0ZmJFeWx0NkExb0VhbUtiU2RIaDRjMFVWWHZhdw?oc=5\" target=\"_blank\">Taco Bell hit with class action lawsuits over data breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Top Class Actions</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "929d75e3f9593445b162",
+    "title": "WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day Address - Mediaite",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdm9vOVNiSUFxdUc5aGNPM2JxRE03dUk4V1JUeVNOcnJjR2Z0QXlNSE95Y3d3M203Tnh5S2xTTkNDR0dpdm9wYzd0SGg3SmlTSEh1X1JJdGxZT2lPejNTZTBTMmJKVVhlajFGdVAzOVVDcUU4cUV2Y09oRE9qakptdVJWYzdBb1otUFlFWWI1eXhsLWVBQTBaOEJDTV9BTmxWbjl1RnNnWUpjLVNyYWJJV3BxdkZITG8wNlE?oc=5",
+    "source": "Mediaite",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T15:03:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOdm9vOVNiSUFxdUc5aGNPM2JxRE03dUk4V1JUeVNOcnJjR2Z0QXlNSE95Y3d3M203Tnh5S2xTTkNDR0dpdm9wYzd0SGg3SmlTSEh1X1JJdGxZT2lPejNTZTBTMmJKVVhlajFGdVAzOVVDcUU4cUV2Y09oRE9qakptdVJWYzdBb1otUFlFWWI1eXhsLWVBQTBaOEJDTV9BTmxWbjl1RnNnWUpjLVNyYWJJV3BxdkZITG8wNlE?oc=5\" target=\"_blank\">WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day Address</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mediaite</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "0eeddcd56d5919da5913",
+    "title": "Japanese food maker Fujicco says breach exposed 2.43 million customer data records - CEO Economy",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV29hN2M0VzJvZXBIdkZoclY2WHY0LVZJTHl5QnFGUV9IbEhYZjFFc203bUdGZERmWEZ4ZFlEN2VjdGRXR2F6ZVY4V2ZmVXhuTFJYbEE3a250UmkxVVN2a3hwZDJKdmNlckFJdVo4Nk1QQU9Pc05xYkxnUXdQU1YybUVITk9VSk5OY2xrem1ROE1pZDBaREdOQnpaWG9pRTJoUVE?oc=5",
+    "source": "CEO Economy",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T14:32:14+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQV29hN2M0VzJvZXBIdkZoclY2WHY0LVZJTHl5QnFGUV9IbEhYZjFFc203bUdGZERmWEZ4ZFlEN2VjdGRXR2F6ZVY4V2ZmVXhuTFJYbEE3a250UmkxVVN2a3hwZDJKdmNlckFJdVo4Nk1QQU9Pc05xYkxnUXdQU1YybUVITk9VSk5OY2xrem1ROE1pZDBaREdOQnpaWG9pRTJoUVE?oc=5\" target=\"_blank\">Japanese food maker Fujicco says breach exposed 2.43 million customer data records</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "b3a10fa54234169ab2c8",
+    "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users - GBHackers News",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaOWdXTlJBbERIeTU0NXF2bEtoRXdNcGtvRkdack5lTWZtVExNakNRM1NwSFF5NVEtUGZZc1ViWlR4TmFyNUtzVk5KNWdRSTRVRERWWmJ5QdIBXEFVX3lxTE53QkVyVW5HQXdZUzJqZjJGUm56RkRTdExyRndsbTE3VWZLZ2hMdGxjeXZXVVZyQXM5VWFXVmZMTUVQbzluNHZGT3I5d2FiNVY0R0Z6TEV3NFFLN1Jy?oc=5",
+    "source": "GBHackers News",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T14:27:11+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaOWdXTlJBbERIeTU0NXF2bEtoRXdNcGtvRkdack5lTWZtVExNakNRM1NwSFF5NVEtUGZZc1ViWlR4TmFyNUtzVk5KNWdRSTRVRERWWmJ5QdIBXEFVX3lxTE53QkVyVW5HQXdZUzJqZjJGUm56RkRTdExyRndsbTE3VWZLZ2hMdGxjeXZXVVZyQXM5VWFXVmZMTUVQbzluNHZGT3I5d2FiNVY0R0Z6TEV3NFFLN1Jy?oc=5\" target=\"_blank\">KFC Japan Data Breach Could Impact 17.45 Million App Users</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GBHackers News</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "6e375d938ebc89ce3af1",
+    "title": "REDCap breach at Fujita leaks data on 43,000 - CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxYVVPMUFlNVlILW1aOVpFbk55SHE1aVRYME0xSzhvWWJvSTV2Y0VCT3pwbVRONmdLWHFTLXY3RC1RLVNDN2FqbGVWdElScDBlVklGa2U2dnZPNVF0ZUV3OWlWdW1iaTY5RGFYSUFqdXVka1MzNFE?oc=5",
+    "source": "CASRAI",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T14:27:06+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAxYVVPMUFlNVlILW1aOVpFbk55SHE1aVRYME0xSzhvWWJvSTV2Y0VCT3pwbVRONmdLWHFTLXY3RC1RLVNDN2FqbGVWdElScDBlVklGa2U2dnZPNVF0ZUV3OWlWdW1iaTY5RGFYSUFqdXVka1MzNFE?oc=5\" target=\"_blank\">REDCap breach at Fujita leaks data on 43,000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CASRAI</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "cbdfb3d2a96ec71c3a56",
+    "title": "Erie Insurance discloses data breach - Coverager",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdXVfblRWN2R2T2J0RFNDaWhzQUVMd21aQUw5RGUzdmhQTGZEVklScVd2UlBRTElJRUI1eGRzRWhWRDNMNWJCeENMRkNrbmRNb1cyZWRneF9uMGFWS1d2ajk0bGFhYXJpc0Vv?oc=5",
+    "source": "Coverager",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T14:24:50+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdXVfblRWN2R2T2J0RFNDaWhzQUVMd21aQUw5RGUzdmhQTGZEVklScVd2UlBRTElJRUI1eGRzRWhWRDNMNWJCeENMRkNrbmRNb1cyZWRneF9uMGFWS1d2ajk0bGFhYXJpc0Vv?oc=5\" target=\"_blank\">Erie Insurance discloses data breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coverager</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "028c9dab8170254205ec",
+    "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
+    "source": "Yahoo Finance",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T14:20:02+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5\" target=\"_blank\">SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "c622240877bb92cf59f7",
+    "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+    "source": "Reuters",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T14:13:51+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5\" target=\"_blank\">Pope Leo issues Christmas 'wake-up' call over AI and global wars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "0307e57662659abb610f",
+    "title": "Supré data breach exposes credit card details of 32,462 online shoppers - Beinsure",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5",
+    "source": "Beinsure",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T13:58:16+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5\" target=\"_blank\">Supré data breach exposes credit card details of 32,462 online shoppers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beinsure</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "e5738d1dfe13577816d8",
+    "title": "Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon - Arise News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5",
+    "source": "Arise News",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T13:47:59+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5\" target=\"_blank\">Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arise News</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "daae0b1fe7f432a1f6f2",
+    "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better - Android Police",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
+    "source": "Android Police",
+    "category": "Tech News",
+    "published_at": "2026-12-25T13:45:10+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5\" target=\"_blank\">I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Android Police</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCQkpuNVNXdFZRVWliWkVoRkZ0SEFvdVpQODV2WG9pb2NLYVFHVzlhckxNb0ZhaW9hOE5oX0J6NDM3dm02dGxqbVNObklqUnpBbFE?oc=5\" target=\"_blank\">Gemini Alternatives: 10 AI Apps Like Gemini, Matched to Why You Are Leaving</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font></li><li><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0d3ZUpCaklGd1VZaXYyejVIZG02cDVEY0cxMGxJb1ZZc2pzYmFHZVpkZVQycVpoOUJXLUZWdkE1ZE1KNGlCeTkxbVh4a2J0N0JuSkdUcl9fa0loUXVhbGFidTlEazRRQ2FaM2xGS1djTXN3dEVKdVpIZlgzaWdkckR2UkNqRXo3SzNlakVzSU9pWVNV?oc=5\" target=\"_blank\">Claude vs ChatGPT Memory: Sonnet 5.6 vs GPT-6.3 Astra</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPV01mMFVDbWxVd09EV3dGcmxrYVlrNWp4eFRtRlJTTFEwTTRfUFBxLUZsOE5YVm1lNFlJRml0MkRCdU1sRjh4dTRSQ01va0F0NmlGbkN2LVYxM2V2X2kydURQQjlhMkhud01ubUt5WGhJUWFmOVRsQnR2cmY3a1RjZm1SWkZucTV3bk5RckhOU0VqMTREekdmenlweEpsbUN6bEdxeGtZM2g2VU1z?oc=5\" target=\"_blank\">ChatGPT vs Gemini: Which AI to Choose?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Superpower Daily</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxObXhZRDhxNHZZM1ZKbFM5XzZRRkQ5cFktRWRKZ0xZZmFLTVprRHZjTjEtemZEVXAtSlU1WFZ5LXZmak10RDJSNlV1OWI1WUJCaVB5eEdVRzBSRkhBbDhEd0RXZnlJcHF0d19UU21tclJWa1RCNTl5TE9YM1F1NmJoVi1QZTB3aDlyUnNhWHF2N1NENV9hWFpZZTRFcWRES05iZENqT1ZCeUVMV3l4cXp0NXJGaFlvdDg?oc=5\" target=\"_blank\">5 Free ChatGPT Alternatives for 2027: Compare Features, Usage Limits and Privacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Forum</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "215a9469510afd0e03ae",
+    "title": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays - Push Square",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVJyM2g2Y3M2UV9uM3dUNGxKTEdrbWtZUWZmSmhya0JESUZrN1dFWnpoVGM5d25nSVlhaTBEaUlBQTBqWnppb3hXeTJ5Q1hJYU5VWEthMndEbWVhVDUzS0FBT3ZCWC1FczZZUjVSUG9SMUVCTlVvN0JsN2Rtc3VFYkQ1ajNpN2RIODRIQ09VQVAtT2s3LVozMUlDRGJKUDMtbkF2YWdxNUh6aXNNQWtB?oc=5",
+    "source": "Push Square",
+    "category": "Tech News",
+    "published_at": "2026-12-25T13:30:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVJyM2g2Y3M2UV9uM3dUNGxKTEdrbWtZUWZmSmhya0JESUZrN1dFWnpoVGM5d25nSVlhaTBEaUlBQTBqWnppb3hXeTJ5Q1hJYU5VWEthMndEbWVhVDUzS0FBT3ZCWC1FczZZUjVSUG9SMUVCTlVvN0JsN2Rtc3VFYkQ1ajNpN2RIODRIQ09VQVAtT2s3LVozMUlDRGJKUDMtbkF2YWdxNUh6aXNNQWtB?oc=5\" target=\"_blank\">This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Push Square</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "1bf497d01918d8bd1aa2",
+    "title": "WalletConnect Reports User Data Breach - ForkLog",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdU1RcG9jbXpNdzVtUDJoQk4ya1FjY0RNeWhwclBEZWNvYkpEbU9TTVlxeGNSMWRVa29meU1XV2VwaEt2V09xTUo3S3A0d1VHcmlKYklSNEFjaFNqelRNMjA1TlBkTGdkUi1QaGhGcw?oc=5",
+    "source": "ForkLog",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T13:30:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdU1RcG9jbXpNdzVtUDJoQk4ya1FjY0RNeWhwclBEZWNvYkpEbU9TTVlxeGNSMWRVa29meU1XV2VwaEt2V09xTUo3S3A0d1VHcmlKYklSNEFjaFNqelRNMjA1TlBkTGdkUi1QaGhGcw?oc=5\" target=\"_blank\">WalletConnect Reports User Data Breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ForkLog</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "121d33405ab780fe22e6",
+    "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow - Tom's Hardware",
+    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOQU1fUUFBd2JsU0VLNnctbGlXUjVtbzRwTkFjS0R2NU1JQ2QwazI5SmFRVDJRUmdoOEtMYjVFX2NGSm9Hdm4wZ0ZtLUJkZm90TGtjOWZtdE44WjNTRzIzQjFxOURMZk9GeUNzQXBoTXBYR3pnemhBLXlIYXhYYXFKZ2NycjdsQTREWllvczVmTlVxWTBFbTZEQXlIOXJoX3ctU0NzUEZ4M1VoUGlmMVNQdmQ5UWhmRk5aYklPQ3Jwc1FWdjlmYVNGd0NPOTZMV1NLQ0dqZmx0blFxX2k1RVJmblVFRXdWa2FwNzFmS0E5Q1lqZV9uVFlCOGF4M1FzR3pBZEUtaDB1MndMWTBrRjRoSXdyS3ZVTE5CYWxFYUtvOXZwd2kzS0RYN3Q5YUtLZUcteTlfNTFhRGxXSWdOTGdB?oc=5",
+    "source": "Tom's Hardware",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T13:29:07+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwJBVV95cUxOQU1fUUFBd2JsU0VLNnctbGlXUjVtbzRwTkFjS0R2NU1JQ2QwazI5SmFRVDJRUmdoOEtMYjVFX2NGSm9Hdm4wZ0ZtLUJkZm90TGtjOWZtdE44WjNTRzIzQjFxOURMZk9GeUNzQXBoTXBYR3pnemhBLXlIYXhYYXFKZ2NycjdsQTREWllvczVmTlVxWTBFbTZEQXlIOXJoX3ctU0NzUEZ4M1VoUGlmMVNQdmQ5UWhmRk5aYklPQ3Jwc1FWdjlmYVNGd0NPOTZMV1NLQ0dqZmx0blFxX2k1RVJmblVFRXdWa2FwNzFmS0E5Q1lqZV9uVFlCOGF4M1FzR3pBZEUtaDB1MndMWTBrRjRoSXdyS3ZVTE5CYWxFYUtvOXZwd2kzS0RYN3Q5YUtLZUcteTlfNTFhRGxXSWdOTGdB?oc=5\" target=\"_blank\">Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "e05c0bc99359f6f74ff5",
+    "title": "You install or try these apps on your new Android smartphone - 9to5Google",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05eXliMGpMbDh4Z1pUaUFlTWU5akhscHVqQW9oMERBR21QTmxmdDNwdEtYdnJnWHVXaERCU0c3dE5JS2RmeUVfVVVWTzQ1U1FzbkJ0WFZQV05KREpzb0hqUVJKb2JCUUFVRExPWGFPRQ?oc=5",
+    "source": "9to5Google",
+    "category": "Tech News",
+    "published_at": "2026-12-25T13:29:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE05eXliMGpMbDh4Z1pUaUFlTWU5akhscHVqQW9oMERBR21QTmxmdDNwdEtYdnJnWHVXaERCU0c3dE5JS2RmeUVfVVVWTzQ1U1FzbkJ0WFZQV05KREpzb0hqUVJKb2JCUUFVRExPWGFPRQ?oc=5\" target=\"_blank\">You install or try these apps on your new Android smartphone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Google</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "4274d6efb5436569e21f",
+    "title": "Government Implements New Construction Norms Amidst Industry Concerns - Ratopati",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcldMQzQ3eThVai1qWDlRLUJsM01vV2hFanVoQ0JuMl9XQk9yUEpFOXAycl96TWFFS1h2a0pCVVJJcGJ4TEw5MXV0b3BIcFljTU1qRmo0dGc4WWhNMURhV0xZclZsMDk5cTFQRjBhOXdmNExtTXo4ajNTM0RIemlVR01aMGp5WUxCWmlSOFU4YzVSQXpHbUhqWm9xbmlUdVZWeS0tWFhNQ2x3c21mZ0xmV2pfNnJrcUpreWt6Q2Z5Rjl1aWZDNFhLT1UtLTAwbWhBeW5IM2pTaXptUQ?oc=5",
+    "source": "Ratopati",
+    "category": "Nepal Technology",
+    "published_at": "2026-12-25T13:18:26+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcldMQzQ3eThVai1qWDlRLUJsM01vV2hFanVoQ0JuMl9XQk9yUEpFOXAycl96TWFFS1h2a0pCVVJJcGJ4TEw5MXV0b3BIcFljTU1qRmo0dGc4WWhNMURhV0xZclZsMDk5cTFQRjBhOXdmNExtTXo4ajNTM0RIemlVR01aMGp5WUxCWmlSOFU4YzVSQXpHbUhqWm9xbmlUdVZWeS0tWFhNQ2x3c21mZ0xmV2pfNnJrcUpreWt6Q2Z5Rjl1aWZDNFhLT1UtLTAwbWhBeW5IM2pTaXptUQ?oc=5\" target=\"_blank\">Government Implements New Construction Norms Amidst Industry Concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ratopati</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "957aec0b28a0dc304c09",
+    "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - New Castle News",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRGw5TWdUeklqaFlQVXFmTllVMXlCS0RoRTFXeWpDQjZHXy1zV0c5WTZRdWJmWVBadlBLVUwyZlQ5SE9VYUduTGg1eXlHbF83dDhKR05VMnF4N1lHNWE4Qkk1UUV0LTU2Ykh1YmRlNW9IM3NSQTYzdFZaOFFIZU02QVRXOExpWFdCai12N1hwV0hUNU9DdzFyWVN4c0JwNFBwSWRVUlI5ME1Wd0tBOUxEZVBYbEZYM1BiY3NUUHRLQnJtTnJlRS04dW5rV2lqYnN3ekIwX0pzVzRSVVBHYWF6WFJMWjRSQkhyLTlkc3NxbFRJeDFjemo0MU1hVDg?oc=5",
+    "source": "New Castle News",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T13:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRGw5TWdUeklqaFlQVXFmTllVMXlCS0RoRTFXeWpDQjZHXy1zV0c5WTZRdWJmWVBadlBLVUwyZlQ5SE9VYUduTGg1eXlHbF83dDhKR05VMnF4N1lHNWE4Qkk1UUV0LTU2Ykh1YmRlNW9IM3NSQTYzdFZaOFFIZU02QVRXOExpWFdCai12N1hwV0hUNU9DdzFyWVN4c0JwNFBwSWRVUlI5ME1Wd0tBOUxEZVBYbEZYM1BiY3NUUHRLQnJtTnJlRS04dW5rV2lqYnN3ekIwX0pzVzRSVVBHYWF6WFJMWjRSQkhyLTlkc3NxbFRJeDFjemo0MU1hVDg?oc=5\" target=\"_blank\">AI Q&amp;A Part II: Artificial intelligence, security, misinformation and deepfakes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Castle News</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "20c4efbc6fea92cfd895",
+    "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmg5S3dFMHl0ZDhqdnVCUGs4LXk2M1l3c0lkZzJqREdNa0RxbzhPc19FbFVISTRZQnEwRDlNRlUwTjN2NHoyeVFORjl6dWlNSVIwVWZOSkp6VnhfdVhoUnZiQ290ZUNQcGxtRHA3VXpOY2ZTQmI5SFN6Sm00U2YzUDF2M2NQcG1LbVNWWGVMUlJONFQ1bmg2ZWxEYkpHeGtxUjlYdmJtc2syZWRBRUV2OWo5ZjRENGp5?oc=5",
+    "source": "The Motley Fool",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T12:44:01+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmg5S3dFMHl0ZDhqdnVCUGs4LXk2M1l3c0lkZzJqREdNa0RxbzhPc19FbFVISTRZQnEwRDlNRlUwTjN2NHoyeVFORjl6dWlNSVIwVWZOSkp6VnhfdVhoUnZiQ290ZUNQcGxtRHA3VXpOY2ZTQmI5SFN6Sm00U2YzUDF2M2NQcG1LbVNWWGVMUlJONFQ1bmg2ZWxEYkpHeGtxUjlYdmJtc2syZWRBRUV2OWo5ZjRENGp5?oc=5\" target=\"_blank\">2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "35c84f02625eb51d8c83",
+    "title": "Nvidia App bug is reportedly hammering SSDs with gigabytes of needless writes - TechSpot",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUlpQ3dvejQwLVI0ak5EVkUtbDlmYXMwTVRmazctcGwydVdPdkpRR0tMLWdYRjdzanZqekRsc0hweDM2NWlIWUxpSUhlb3hnODFNeDdaMW4xSlZhZ25zVEtYZUFFRWs3c3NRNXFDWnJrVllqVUtlOWM1XzJqaFZYVzdETXUtbEVWaXZzTFJFM1ZWOWJId00wdVBwdlJWNkJLVFZz?oc=5",
+    "source": "TechSpot",
+    "category": "Tech News",
+    "published_at": "2026-12-25T12:44:00+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUlpQ3dvejQwLVI0ak5EVkUtbDlmYXMwTVRmazctcGwydVdPdkpRR0tMLWdYRjdzanZqekRsc0hweDM2NWlIWUxpSUhlb3hnODFNeDdaMW4xSlZhZ25zVEtYZUFFRWs3c3NRNXFDWnJrVllqVUtlOWM1XzJqaFZYVzdETXUtbEVWaXZzTFJFM1ZWOWJId00wdVBwdlJWNkJLVFZz?oc=5\" target=\"_blank\">Nvidia App bug is reportedly hammering SSDs with gigabytes of needless writes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechSpot</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxPenBlR1dfcG1CbVZCR2Y0ZzJQX01QUUQxeE5DVHdzWXdVb0RCcVBnRkg0M2oyRnhlMUJxWXhYUFNwVEJKX3NGclhuM0JiUlJDSkNLdFlSWWVLMDlWUzlCWk9DaHN5QVFUenhGYTdtSjVsUkp0NFlzckRCdV9QaGJEWTFDcjBEbzdPWVM0TnJaWVpGVjBGUDNaY01paDQyeHlBU0ViZmI0QnhENmlPZFJ6SWNkMFc3YlFoTFdwT0lGNTJzZ1RHNjdHdUJjLXVSTlBVcGR2cVdmZzBhVS1hYmVMVGo3eUtWanRBTy1JbXRGbkE4ZE95ak16anUxdlVHQUZlSmgxckZYdWxXTHFtLVlmZ1dfWXlFWmFhejRIR0RXa3VCUXlBOFZuNUhFVkFGaGZSbkJIa09xYw?oc=5\" target=\"_blank\">Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOc243RVZrT2J6MGNoSW5MRjk5N2lnZzhTV1FCRWUzVE1iR29xbng0NmRQcllWa0hWUWhnMlRMQ3NMMldxcXZCcC1za3ppUDlBSVhRYmh6NXk1R3JBLWxpSmhsRVFfa1NWWnVta2NDMDAzejY3bTYtMmU0aFRYRHRmUDBudWVfdC0yc3J6ZGwyVTJFcm5iR3FESnZYNnFXSlBLMGhJ0gGoAUFVX3lxTE5UQkZhdnl2bUsxenZJRkFUMUNuUXg0X0REQWdFVVh2dXExVGFkbUhMMWdvTDJkVW9BbnNZay1aYzhsOFBPZjhYMzBwSmhVSVBleVNHMXhHcXZ3d2ZEWGlEOFU2TVNySldFME1nOHV5dzA0ek1BbkxrYVVILTZudHRlUzdGSld4em16aGlKZVk5dlcyYWNGaVRmSlRPZ2xOWlhSbzZXU09GZw?oc=5\" target=\"_blank\">NVIDIA App's Screenshot Gallery May Be Causing Excessive SSD Writes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPowerUp</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1dvVFJ6WDFMNjI0U3U0aVI1UDg1ZVJSOEZJTTROVzlwbFpZa3hFN05sbjM3SlJUcUxiQUoycWFCSHpmTmVKTWphZm9Rd3VzZ3dtOWkyTTR3YVBVSDNpQ09jWndOUGV5ZTRMOFR3YjhaaThaNVFCVjUzUmVES013aUR2OUlFNXFV0gGOAUFVX3lxTE9BTVF0bmNhMFF0VVM1SFdaUkRmSG9xSW1XczBJSGduWlNDcGZyUy1GYWxBMndyTFdKZ0tlbDBmLUxULXYzSVgtek9JdjFrYml6ZWViN3FaZFlCMW9LMzVyYzhKM29KeEtWb3Y5NC1hUEtnMkJ0Y0RUeWt6cnJ3WGIyQTFMVmY2NmFzUkFpbGc?oc=5\" target=\"_blank\">NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For 40 Minutes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wccftech</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDlONVZnQUR1ZXkzRnNPZ2dKUUJvdC1sb3NqRHE0S0w4LUlVbWsxTW1JU3ZWOG1mTm4ycVFfVTFmakVFaHgyblAxS2xNdVBHT2d0NjdXTHNKeUsyUFltenhuMVNFYnlGVDNhYTFoSFZ5aDZYdlc3aVhyVUhGYU1kMlBodW51VmdsZzQ4X0pnNnFHa2g5NWdRaGFqenEwbmY5WnNYR1puWVpScXJUOWVtZzJSODU2RHVLaWNB?oc=5\" target=\"_blank\">Nvidia App Overlay Linked to 157GB of Startup Writes on One PC, Forum Logs Suggest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Forum</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "8494230e4345b547b225",
+    "title": "Pope Leo XIV marks Christmas with warning of AI, hope for peace - DW.com",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVhjajQ2Yko5Tk1oTmVSYklGZWt5OWc2YURoUDE0b0lUTGxHaVdVTFYxcmg0d1lBbkhpUVN3ejFyLUEwVTRXT25Lc203OUE0UkxNOVNOak1lR2xabk9mSlk5QlNSb0FnT3UzZHpTY2RzTkU4bjFBQUM4b01RM3gwRjBRWFd6OVIzalZSM1VMUG10dzlvNFY3Vndwb9IBmwFBVV95cUxNSXZGdk0yUlFWNTZFVi1pc0VnRDVkbEJZcTVWbHF5NFJTRmwwcUhoUFEtQ1ZkUVJUYTZEa0l5eENmQTc2cDhhVnI2c0thdG9ZOWROWmdhRGIwaGREclhvdHF1dzBqb3h2eTl1YUZBVVdkMjFYcUtvbGo0Z3BKcEh4VXBMS0NQYUFJU0VPTF9FcEp3ZWw5WHJramJTRQ?oc=5",
+    "source": "DW.com",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T12:33:43+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVhjajQ2Yko5Tk1oTmVSYklGZWt5OWc2YURoUDE0b0lUTGxHaVdVTFYxcmg0d1lBbkhpUVN3ejFyLUEwVTRXT25Lc203OUE0UkxNOVNOak1lR2xabk9mSlk5QlNSb0FnT3UzZHpTY2RzTkU4bjFBQUM4b01RM3gwRjBRWFd6OVIzalZSM1VMUG10dzlvNFY3Vndwb9IBmwFBVV95cUxNSXZGdk0yUlFWNTZFVi1pc0VnRDVkbEJZcTVWbHF5NFJTRmwwcUhoUFEtQ1ZkUVJUYTZEa0l5eENmQTc2cDhhVnI2c0thdG9ZOWROWmdhRGIwaGREclhvdHF1dzBqb3h2eTl1YUZBVVdkMjFYcUtvbGo0Z3BKcEh4VXBMS0NQYUFJU0VPTF9FcEp3ZWw5WHJramJTRQ?oc=5\" target=\"_blank\">Pope Leo XIV marks Christmas with warning of AI, hope for peace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "dc3cd3aea48661f04ad6",
+    "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
+    "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
+    "source": "Tom's Hardware",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T12:30:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5\" target=\"_blank\">World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "ada336243b36ffbfa731",
+    "title": "Android phones can now share photos with a simple tap - Fox News",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuSHpnWlZwcjlIY0ZhOEJNU09MSVZQTGlYNGVjZ0VQLXhqdHVQRzVMaGxRU2RLVDhELTlEQjNtMEZGbS14dUxsa0g4Z1hmTHAxc2tYMFdycGwxdXExMlJhSXNtNTlvRzU0UXVaRmRpY2JrOUMwdWfSAXtBVV95cUxNS09OdkQ3bERsaTJidGkxMXowbmxVZTRnbzFpbXAtRE5Wb3h0aFJzRmMwdHk2RUJMV3hMSHFjakdvOEdHRDJUaGl0VmY1TThaRVNudVVZR0tDVTVUcVJHTGpfUHlIOGN3TWgzcVBBcWlwRjl6akFPQXF5VkU?oc=5",
+    "source": "Fox News",
+    "category": "Tech News",
+    "published_at": "2026-12-25T12:28:33+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBuSHpnWlZwcjlIY0ZhOEJNU09MSVZQTGlYNGVjZ0VQLXhqdHVQRzVMaGxRU2RLVDhELTlEQjNtMEZGbS14dUxsa0g4Z1hmTHAxc2tYMFdycGwxdXExMlJhSXNtNTlvRzU0UXVaRmRpY2JrOUMwdWfSAXtBVV95cUxNS09OdkQ3bERsaTJidGkxMXowbmxVZTRnbzFpbXAtRE5Wb3h0aFJzRmMwdHk2RUJMV3hMSHFjakdvOEdHRDJUaGl0VmY1TThaRVNudVVZR0tDVTVUcVJHTGpfUHlIOGN3TWgzcVBBcWlwRjl6akFPQXF5VkU?oc=5\" target=\"_blank\">Android phones can now share photos with a simple tap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGY4U004MFBTMTZUUlFiajUzT0pUSWJnNlN2UXZRY1c0cVYzSjhFZEpudUlFVDk2WjMtVHNDeGp2cGNZZmlQYThqM1R5RFk1NWkyYVphQ3RkMDJzRkFCNFV0dlRkUUFobUFLSFA5WnJTMm5PSnlhYkxnbUJ1ckNJUmlwcUNSTE91Y0JRSE5TZnBWdw?oc=5\" target=\"_blank\">These Android Phones Can Send Files To iPhones Via Quick Share</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BGR</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivAJBVV95cUxNYWxQTEZyZ2VNSGJ6dzYtMVhvSW5RUll6a3BfMTJ5anlHTWtjQTJxMkpYUEVvRU9uSWcxVVJFVlBWQ3BjREJwN2d0NDJiRUdGOGdNWDdhLWItMXlOdDM5QXZ3dEl2WGZUZFptRFBnLVpVeEtRU1pXQVBGa2lObmRkcUxYS3RUVG5vWGN4ZjF6YUJ6Umo3TkRjZ05BVUFvQWt0UUo3ZHRBbmVRZ0g2RWJRVmE2UC11ZDFyS0l2dEFFd2JNNFo0SXFWamo0ekRuSktlVnVPaUlQMnE3aFd3VUVHZ0UyWUVOWG50OXp1TUhrRE1qUkM3TjdWbmhZdTNUbDBzSy12RjRlUGxQSHRTNUFEMnBPQm1tMnBmcTFpdEJDMXBDaV9aMUF3VlZ4a3o5ZHdqTnptUFBISXd2TVdz?oc=5\" target=\"_blank\">'Self-sharing' feature added to Android, making file transfer between two smartphones easier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPana</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "1b8a53e082243ff3dc69",
+    "title": "Body, Soul, and … Artificial Intelligence? - The Banner",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5",
+    "source": "The Banner",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T12:18:44+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5\" target=\"_blank\">Body, Soul, and … Artificial Intelligence?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Banner</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "0c8ab3da910fddbe714f",
+    "title": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows - Snopes",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Hd254VllMSVhHaFBCUGFDMjlDX3p3VWVNdzBrS05ZMlVkWVk4czRLU2o1Z0plLUEtWTl6SnhibWdhMlFMWFVmakNUdzFob1ExWTdNS2k4Rk5zVHhSZkotcm9SQjU5Rmha?oc=5",
+    "source": "Snopes",
+    "category": "Fact Check",
+    "published_at": "2026-12-25T12:04:24+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Hd254VllMSVhHaFBCUGFDMjlDX3p3VWVNdzBrS05ZMlVkWVk4czRLU2o1Z0plLUEtWTl6SnhibWdhMlFMWFVmakNUdzFob1ExWTdNS2k4Rk5zVHhSZkotcm9SQjU5Rmha?oc=5\" target=\"_blank\">Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Snopes</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "dfdf3aac3efbd638cdf5",
+    "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - Yahoo News UK",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CNjlUR1dpUlJtZUlUMGpIZkQ2b1dkLXZsb2dybThDYWxpM3o5Uk9kOXA1d01pVnljV3hOdDJmSm1JbUNvNWVhVGxvT2VtM0s0OGNra29NU2dPRW1MUU5hNldaVUNQU0Y4aGlNZS1Ib2dfSkc5dmF2SzFvbk0?oc=5",
+    "source": "Yahoo News UK",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:56:37+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9CNjlUR1dpUlJtZUlUMGpIZkQ2b1dkLXZsb2dybThDYWxpM3o5Uk9kOXA1d01pVnljV3hOdDJmSm1JbUNvNWVhVGxvT2VtM0s0OGNra29NU2dPRW1MUU5hNldaVUNQU0Y4aGlNZS1Ib2dfSkc5dmF2SzFvbk0?oc=5\" target=\"_blank\">Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News UK</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "135937586f7f19582e4c",
+    "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNajNtZmpISXE4SDhHVzBFMmM5c2pZM3RlMjJNU0dRTWRHaE9aeXpXMFFfUVFEOGxTNjQ3OXk3Z1JVN2Rxb0lFUUdzN093TVRPcFZoYVhIbXNxWk5XNWFpSHJUdUZqZzM2dmlOalRMWDQycTdseEtsT1hPOU13OFdOUUFhYnctSFdDcmlQaGdVN0lWTzdiVHlQV0g2U1RzTWQxZk9qXzhwT1YxUk5VYW9fSy1VaUNCLThKbTVUVXM4YzVBQnJVSzMtdWZVNkpPYjZWVzBBSklMeHBwLXZNSzdMN1BqTjRQT1l2cE8tSWwzVmJOdDYxdzgybWJ1dmlxWWl1c284R2ZldlJSSXluNG1XRmRNMnBCS1c5SlZpbUctUFdoZFpqZzF1ZDlMWFAwQ0hOWVU4WHVSclBiQWRseHFwLUQtZjJRYkVCNmpmWTI0Z3FhSmF1RFF5OEZaNm9hdGlGMVg1TXA0NHQ0UUxjLU5yOVBMcGxiam00LWVjMUV1QQ?oc=5",
+    "source": "The Globe and Mail",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:50:59+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wJBVV95cUxNajNtZmpISXE4SDhHVzBFMmM5c2pZM3RlMjJNU0dRTWRHaE9aeXpXMFFfUVFEOGxTNjQ3OXk3Z1JVN2Rxb0lFUUdzN093TVRPcFZoYVhIbXNxWk5XNWFpSHJUdUZqZzM2dmlOalRMWDQycTdseEtsT1hPOU13OFdOUUFhYnctSFdDcmlQaGdVN0lWTzdiVHlQV0g2U1RzTWQxZk9qXzhwT1YxUk5VYW9fSy1VaUNCLThKbTVUVXM4YzVBQnJVSzMtdWZVNkpPYjZWVzBBSklMeHBwLXZNSzdMN1BqTjRQT1l2cE8tSWwzVmJOdDYxdzgybWJ1dmlxWWl1c284R2ZldlJSSXluNG1XRmRNMnBCS1c5SlZpbUctUFdoZFpqZzF1ZDlMWFAwQ0hOWVU4WHVSclBiQWRseHFwLUQtZjJRYkVCNmpmWTI0Z3FhSmF1RFF5OEZaNm9hdGlGMVg1TXA0NHQ0UUxjLU5yOVBMcGxiam00LWVjMUV1QQ?oc=5\" target=\"_blank\">Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "c29304c6dd0890444703",
+    "title": "Swiss railway subsidiary hit by data breach affecting 31,000 customers - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjZRLUY5UGRxU2NRUHZqRXVEMWJEU09qWGF6RWJEU3JJTWNrbVZ1M1JFV2NZODFyU2hpVDctTGNBSnlKdGJVRGZ0a2tneDZvaGpQS1NFQ2xvV19aZVlIWW5BT3hCcU1KYXhRY2hIajBKRG5HRnh3VHRDOTF6SkpWRTVSQk9xVm92cVY0NG1vd0ZHLUN1OUJUX1A5UkwxTUZoWUZOQTFNYVVQQQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T11:44:54+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjZRLUY5UGRxU2NRUHZqRXVEMWJEU09qWGF6RWJEU3JJTWNrbVZ1M1JFV2NZODFyU2hpVDctTGNBSnlKdGJVRGZ0a2tneDZvaGpQS1NFQ2xvV19aZVlIWW5BT3hCcU1KYXhRY2hIajBKRG5HRnh3VHRDOTF6SkpWRTVSQk9xVm92cVY0NG1vd0ZHLUN1OUJUX1A5UkwxTUZoWUZOQTFNYVVQQQ?oc=5\" target=\"_blank\">Swiss railway subsidiary hit by data breach affecting 31,000 customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "4e1d1b6ba86d093233c9",
+    "title": "Pope Leo Christmas homily: Pope Leo XIV highlights challenges of AI in Christmas 2026 appeal for human dignity - ABC7 Chicago",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUN4WXBKb283MEswTHRWeDhRRDRxTi00MHpETU56Tjh0MDBYUDRsZ0tuV1B6TWpaUTdBMFl0Z210NlZZVlRDRXVxdGNlQ09MdnRZSVhrTlJvYXViODZ1Tlo4OVpSOUtILWFDYU83bU14WU1uQS03QlRzYmF2RUVraE1mZ3JPXzVael92NWRjcXRhYTBLNnB2MDN6ZTRwMVF4c1Y5RmxfUXRlVGZMUzVwSm12UnM3ZG96Q0hZ0gHAAUFVX3lxTE83OU1TY2RPX1FTZ1lQVkttNWQ0UFByb0VxV3dDaDJmcTRCZ0hMVXFxbTRHakp6WU1xajRFbV9DYUZsNmlpNUJZS3hMUmV1TDZWbVNIYXI5ck5ZYmxENk5LXzd6aDl6YTlKU0Q2Z2lYUzQ0TlE0eWxJRzFvUnJvb1RiS1JIVHVMd3dpOVJIcTFhYy1oMlAxLVZtVU1KNEliSkZrLTdFY2FETl85WXpReWpDVmRqZjRCX2hDT19UbnB2Sg?oc=5",
+    "source": "ABC7 Chicago",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:43:20+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUN4WXBKb283MEswTHRWeDhRRDRxTi00MHpETU56Tjh0MDBYUDRsZ0tuV1B6TWpaUTdBMFl0Z210NlZZVlRDRXVxdGNlQ09MdnRZSVhrTlJvYXViODZ1Tlo4OVpSOUtILWFDYU83bU14WU1uQS03QlRzYmF2RUVraE1mZ3JPXzVael92NWRjcXRhYTBLNnB2MDN6ZTRwMVF4c1Y5RmxfUXRlVGZMUzVwSm12UnM3ZG96Q0hZ0gHAAUFVX3lxTE83OU1TY2RPX1FTZ1lQVkttNWQ0UFByb0VxV3dDaDJmcTRCZ0hMVXFxbTRHakp6WU1xajRFbV9DYUZsNmlpNUJZS3hMUmV1TDZWbVNIYXI5ck5ZYmxENk5LXzd6aDl6YTlKU0Q2Z2lYUzQ0TlE0eWxJRzFvUnJvb1RiS1JIVHVMd3dpOVJIcTFhYy1oMlAxLVZtVU1KNEliSkZrLTdFY2FETl85WXpReWpDVmRqZjRCX2hDT19UbnB2Sg?oc=5\" target=\"_blank\">Pope Leo Christmas homily: Pope Leo XIV highlights challenges of AI in Christmas 2026 appeal for human dignity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Chicago</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "6b90716e294a8a8f601b",
+    "title": "Hackers steal KLM employees' personal information in data breach - NL Times",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2tRT1o1WHdwU1RBUGxmUVRfRFVuYVBkcVJzbmo2RW1PRlBaNVBaX2NYajIzQjZzMXVTUWd6U0NJQm5UV1Fjd2hsVW51WU5jUmNYNzdLTEk5a19KSkRQaUxrSThpOGg4Z2R6UFd3M3psX2pSZjdWY2lmQk1ieHZxU1Vkb2h0X2lISkl5MFV1U3BzUzJi?oc=5",
+    "source": "NL Times",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T11:30:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2tRT1o1WHdwU1RBUGxmUVRfRFVuYVBkcVJzbmo2RW1PRlBaNVBaX2NYajIzQjZzMXVTUWd6U0NJQm5UV1Fjd2hsVW51WU5jUmNYNzdLTEk5a19KSkRQaUxrSThpOGg4Z2R6UFd3M3psX2pSZjdWY2lmQk1ieHZxU1Vkb2h0X2lISkl5MFV1U3BzUzJi?oc=5\" target=\"_blank\">Hackers steal KLM employees' personal information in data breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NL Times</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "f9903acfb183a5eeaf29",
+    "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONHZqbEpZZkhwNWpzbDZzOG9RRE1Id1pwMTNFVGQwRlFydTMyTFlvZlBqbXhKZDBVczhWeGxfZWNrNHJKdnMxcEhHWVpTUEFTYU41RDB5NngwQ3BBbkRJSkNMUVIzbVJnUkJrUWUzTEQ4TTIzLWNLSU9IRGVOT182NkVYY1pjVGk3bldlbzd4c25Ubml3WjRqZks3NHlUVEwzRXFZWllVdzRjV3gtNGdQR0gwdEppWTY4dmFTdFBLVGFhem4yZkV0T2NrM1ZLakhYNmpDTkhiZ3RYbTRXVXVjLTdBMTM5dExZTjYxS0hIM2ZKX2haYkVMbjFhYXJUVGJIY1hzbmFFWEp0T0xjR0tZOG1FWTZGYm9lUVM4MEZCUFI3MjlnVndjd0QtZnFDd00zTmJPR3pVLVdOYUUyY3I5Z1FiOEZQUQ?oc=5",
+    "source": "The Motley Fool",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:22:01+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgJBVV95cUxONHZqbEpZZkhwNWpzbDZzOG9RRE1Id1pwMTNFVGQwRlFydTMyTFlvZlBqbXhKZDBVczhWeGxfZWNrNHJKdnMxcEhHWVpTUEFTYU41RDB5NngwQ3BBbkRJSkNMUVIzbVJnUkJrUWUzTEQ4TTIzLWNLSU9IRGVOT182NkVYY1pjVGk3bldlbzd4c25Ubml3WjRqZks3NHlUVEwzRXFZWllVdzRjV3gtNGdQR0gwdEppWTY4dmFTdFBLVGFhem4yZkV0T2NrM1ZLakhYNmpDTkhiZ3RYbTRXVXVjLTdBMTM5dExZTjYxS0hIM2ZKX2haYkVMbjFhYXJUVGJIY1hzbmFFWEp0T0xjR0tZOG1FWTZGYm9lUVM4MEZCUFI3MjlnVndjd0QtZnFDd00zTmJPR3pVLVdOYUUyY3I5Z1FiOEZQUQ?oc=5\" target=\"_blank\">Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "ca87dc90bfeff81cce9f",
+    "title": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible - Steam Deck HQ",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5",
+    "source": "Steam Deck HQ",
+    "category": "Tech News",
+    "published_at": "2026-12-25T11:21:41+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5\" target=\"_blank\">Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Steam Deck HQ</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "22cc2067be88dfd87474",
+    "title": "Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows - Middle East Eye",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbF9yZXVrUXZCQ3dydlFNbUh4c0taNnhSdjhYZ3NCYVNHTWl1Mk5TRzNSUnVJc2Y4WEEtMV9PNzZadGMzblhVRzZxOGtTaWxYZUU5dVZWelBXbl9IanFvZVhNR2pfckNWUlRiWi1EWG5wQVQ4cGJaLVNQUzNySk1KOExfcG5nLWQyRUhGQVp0ZmZUX0dKWDJMSzBJZ3ZPeHpwQlU4V3hHUHJfb3J6aHByMmZoRnUwVjg?oc=5",
+    "source": "Middle East Eye",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T11:15:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbF9yZXVrUXZCQ3dydlFNbUh4c0taNnhSdjhYZ3NCYVNHTWl1Mk5TRzNSUnVJc2Y4WEEtMV9PNzZadGMzblhVRzZxOGtTaWxYZUU5dVZWelBXbl9IanFvZVhNR2pfckNWUlRiWi1EWG5wQVQ4cGJaLVNQUzNySk1KOExfcG5nLWQyRUhGQVp0ZmZUX0dKWDJMSzBJZ3ZPeHpwQlU4V3hHUHJfb3J6aHByMmZoRnUwVjg?oc=5\" target=\"_blank\">Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "998e7cb6ca0f9979c902",
+    "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - WATM",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaTJ6TERzQmc0TDh1bjhIbFc5NlBxVkVjVmJEb2xPNlhHZGZFZkZ6UmIyNW5HN21fTndLemJzWS1SVXk0YnM4OUZFQXF4NW1VVUE3ZXdtUjlldnB3V3oxaVl0WERyTGt5Z3dqZGViMjRUNlBqbUpoT2lIZGpjTnh2d2ZhZkpoQ0lRc05QU2hwNnM0NHh3cUJpaWtkT05VSEVWeWxBeERDeWg5R1Y0YjR3MDZtWDBiYzBYcDR6RnJYeTEtT2wxMTREdFg4eHozN2tIclA2Yld5WVVJcHF1MEZOdVB4YlFKRFFxMVpnaHlMajBYZUtQd0VMNnpvOWlydGdWWEsxZjVEZUQ?oc=5",
+    "source": "WATM",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:05:30+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaTJ6TERzQmc0TDh1bjhIbFc5NlBxVkVjVmJEb2xPNlhHZGZFZkZ6UmIyNW5HN21fTndLemJzWS1SVXk0YnM4OUZFQXF4NW1VVUE3ZXdtUjlldnB3V3oxaVl0WERyTGt5Z3dqZGViMjRUNlBqbUpoT2lIZGpjTnh2d2ZhZkpoQ0lRc05QU2hwNnM0NHh3cUJpaWtkT05VSEVWeWxBeERDeWg5R1Y0YjR3MDZtWDBiYzBYcDR6RnJYeTEtT2wxMTREdFg4eHozN2tIclA2Yld5WVVJcHF1MEZOdVB4YlFKRFFxMVpnaHlMajBYZUtQd0VMNnpvOWlydGdWWEsxZjVEZUQ?oc=5\" target=\"_blank\">AI leaders warn of growing risks as Americans prepare for potential cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WATM</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "3f65380792eae05796f0",
+    "title": "'AI ushers in a new era that will bear its signature, but 2026 was marked by warnings' - Le Monde.fr",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzU2QjZaSV9GM1Q0bVF6NEVEeWJfSUNXN0taMzdjNk5EaEVZSFA4TWc4OXBDX25qblNzVThKMURJTm9nZDJFdmYyeTRPVGd4QVNzcUxtbGJFWDQwOEdTLTVTRHNKQ3lpcDJ6dW1qN0NkR0Z5SGJpMG5CWjRKWl9GcTJMMkl0SWJVWDVNclNKa0V3cU9VeVJDSzZNZkdLT3QycnZUbUo1bVYxZlVURnA0YWdrbzRydXNDQ1lrVF9IZ0Y5T25VMlhzUVpkY0kwSEZ0LUN5MmpzempVQlFnNmFsTFZvOWplRkU?oc=5",
+    "source": "Le Monde.fr",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:04:09+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzU2QjZaSV9GM1Q0bVF6NEVEeWJfSUNXN0taMzdjNk5EaEVZSFA4TWc4OXBDX25qblNzVThKMURJTm9nZDJFdmYyeTRPVGd4QVNzcUxtbGJFWDQwOEdTLTVTRHNKQ3lpcDJ6dW1qN0NkR0Z5SGJpMG5CWjRKWl9GcTJMMkl0SWJVWDVNclNKa0V3cU9VeVJDSzZNZkdLT3QycnZUbUo1bVYxZlVURnA0YWdrbzRydXNDQ1lrVF9IZ0Y5T25VMlhzUVpkY0kwSEZ0LUN5MmpzempVQlFnNmFsTFZvOWplRkU?oc=5\" target=\"_blank\">'AI ushers in a new era that will bear its signature, but 2026 was marked by warnings'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Le Monde.fr</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "2c07377dff05e4d956ca",
+    "title": "Artificial Intelligence in Pediatric Dentistry: Diagnostic Applications, Treatment Planning, and Emerging Technologies - Cureus",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkVQVnQ1RldLd3NfdkVmaWhLRGtITXZiSl81bVAzMVNWRnJhc05lRkVJampJeUw5X0k5dmZfZ3h2aVFHeTJFbjRTVV96VmpoMmc5dmk4cWtIYW82NjVjaXZWb056RzFHRzdRUnZ2SllMajZJanlTbXhGMVdfSkhoU3ktQy1ydy1kU3dFMDJkOVhFRV8zN3R4SHF4bjZzdmdMeVlJUzRQMEpVR01yZTRaNG94SjVJUjZ6UXFPdmV2WktaN0t0eUZOdHdVVFlBTDVnWndtdUxWZ3lwYzNYWmZpaUZZZ2NrZGdpUXc?oc=5",
+    "source": "Cureus",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:03:56+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkVQVnQ1RldLd3NfdkVmaWhLRGtITXZiSl81bVAzMVNWRnJhc05lRkVJampJeUw5X0k5dmZfZ3h2aVFHeTJFbjRTVV96VmpoMmc5dmk4cWtIYW82NjVjaXZWb056RzFHRzdRUnZ2SllMajZJanlTbXhGMVdfSkhoU3ktQy1ydy1kU3dFMDJkOVhFRV8zN3R4SHF4bjZzdmdMeVlJUzRQMEpVR01yZTRaNG94SjVJUjZ6UXFPdmV2WktaN0t0eUZOdHdVVFlBTDVnWndtdUxWZ3lwYzNYWmZpaUZZZ2NrZGdpUXc?oc=5\" target=\"_blank\">Artificial Intelligence in Pediatric Dentistry: Diagnostic Applications, Treatment Planning, and Emerging Technologies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cureus</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "3bfe8aa0ac7454300aaf",
+    "title": "Nepal infrastructure market Outlook, Demand and Future Scope - Spherical Insights",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTkNneHRfcW10WHBQSTJxR05MM3paMkoyNGNJTmFqX3JrVUhabGpyOW9xX2RPVFZJUEQwbWhiaXA1VUZ5MmttaFRGTmM2UUg2RzRCbktGM3EwT19zSTFBOTlMYmtzQVZkVVVGbWVuSnJZUmFCLUVjbHlvckpLQXVJaDY2MVZqZnF6YjVvYkQwdWFGSzVvekZEZGloa1V6bERnMmJjeGpoV0dBbWs4RFpUVkdSc3Q3ZU16eWtwdlp1Rm1pUXNXTVZQSHVEb3FnTmppUzhIM29fOTJfX09kMTFBcGZPQW52ZEljN2ZmMi0wV0VMd0JseWg1REg0NUdnTmNqZm1jVVRtel83UQ?oc=5",
+    "source": "Spherical Insights",
+    "category": "Nepal Technology",
+    "published_at": "2026-12-25T11:02:02+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNTkNneHRfcW10WHBQSTJxR05MM3paMkoyNGNJTmFqX3JrVUhabGpyOW9xX2RPVFZJUEQwbWhiaXA1VUZ5MmttaFRGTmM2UUg2RzRCbktGM3EwT19zSTFBOTlMYmtzQVZkVVVGbWVuSnJZUmFCLUVjbHlvckpLQXVJaDY2MVZqZnF6YjVvYkQwdWFGSzVvekZEZGloa1V6bERnMmJjeGpoV0dBbWs4RFpUVkdSc3Q3ZU16eWtwdlp1Rm1pUXNXTVZQSHVEb3FnTmppUzhIM29fOTJfX09kMTFBcGZPQW52ZEljN2ZmMi0wV0VMd0JseWg1REg0NUdnTmNqZm1jVVRtel83UQ?oc=5\" target=\"_blank\">Nepal infrastructure market Outlook, Demand and Future Scope</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spherical Insights</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "0951e4797135f4f43ee8",
+    "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026 - National Catholic Register",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5",
+    "source": "National Catholic Register",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T11:00:13+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5\" target=\"_blank\">Artificial Intelligence and Its Uses Dominated the Headlines in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Catholic Register</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "758c3d25f9a0ec531e54",
+    "title": "Muse Charm Review: This AI Gadget Made Me Feel Like a Chump - Gizmodo",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZTY2aHdWdlZkckRLSnBVYVdKX1QwS2wyZDBpZ29ROHJ1SVQ4RGhOaDBTcEdpWHdCdEcySC1xVTlVRzMyUWVwa1JHYk5mWjhXQUxodGtrY2lJZWhpMG1zWlpzOW9MSVU?oc=5",
+    "source": "Gizmodo",
+    "category": "Tech News",
+    "published_at": "2026-12-25T11:00:00+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZTY2aHdWdlZkckRLSnBVYVdKX1QwS2wyZDBpZ29ROHJ1SVQ4RGhOaDBTcEdpWHdCdEcySC1xVTlVRzMyUWVwa1JHYk5mWjhXQUxodGtrY2lJZWhpMG1zWlpzOW9MSVU?oc=5\" target=\"_blank\">Muse Charm Review: This AI Gadget Made Me Feel Like a Chump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font></li><li><a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBaLTd2RUMxbjRwb1pZZVpscC1XZVp0bmJDZU5uMnNpQlVfZFNWTDRuOW5WSXJyVi0xblA3LXBuT0ZSUkdxcTlqcTlScDBFdDI5eVZud2t1YUNCdW5YX0dCeTR1V2dDREVoajNnYllxUzN0VWlq?oc=5\" target=\"_blank\">Meta Made a Handheld Device for Its Muse AI Agent. The Muse Phone App Is Better.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font></li><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBuUHRBWmh3Sjg3T2ptX1EyWFdjRE5lWE54NGJTWEdNS3RLMm1XakdTa3FEWnhyM1k4RUNaenU3VlIzZVRibUg3RGY5MGdUamRWNU5WcEV2QWJZQVdoZXlqYnp2elZoMEJNTTY1Y1BLOGNlbl9OMGJMRVcyVzhpaUU?oc=5\" target=\"_blank\">Meta Muse Charm Review: The AI Agent Device You Knew You Didn’t Need</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNET</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZGo5N2NPZ2p6cjliRENjRnV4STB5dFB3X21sU0Fadm5GeDMtRWx4YU1kQjFFQU15UWNyZ3dWWXg1Wk8wa0MwbEljRVU3X2gtV2dSU1BndXQ1QV82TUdvNzB5TUdOSDlGVlRxWU5rRmxoMjRYbHNnUnRQZFBXR3dSdmdvZy1vOFd3LURhc3Nrbm9vbVpyYXNEcUg1UmxYRXBLeWpMVjdodUZHYkk0WEtLVGEyaHZCelBZZWd0TTNFNlpoQQ?oc=5\" target=\"_blank\">Verizon Communications (NYSE:VZ) Powers Meta’s Muse Charm With Built-In Service</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kalkine Media</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "2fb28a54721534ec4e97",
+    "title": "Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details - Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGJDdTQ0cF9XSGE2N19KMzdBQzlaQVJBeHpvako5ejNRRld4MDIxaUJvTVdhWHNUQy1IUTJJTkNVX0M2RE92OGhuS0RDMi1lbXdDM2hxU0tKTEdpUWgtdXRLNDhrZDlOLTBPVExCZnFTaktHWFUxdDMtOUtfejZlWTVJcXVMR0lteHMtZ1YtbGxaUDQtbmRuLWY5MkFTdmQzeVNHd09qNWMzVzh4QXVVaHozNXRqdmsydlBSNWVOZkhmc05mX3Fj?oc=5",
+    "source": "Tech Times",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T10:46:51+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGJDdTQ0cF9XSGE2N19KMzdBQzlaQVJBeHpvako5ejNRRld4MDIxaUJvTVdhWHNUQy1IUTJJTkNVX0M2RE92OGhuS0RDMi1lbXdDM2hxU0tKTEdpUWgtdXRLNDhrZDlOLTBPVExCZnFTaktHWFUxdDMtOUtfejZlWTVJcXVMR0lteHMtZ1YtbGxaUDQtbmRuLWY5MkFTdmQzeVNHd09qNWMzVzh4QXVVaHozNXRqdmsydlBSNWVOZkhmc05mX3Fj?oc=5\" target=\"_blank\">Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech Times</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "f1b2f3d16dd4e58d8fab",
+    "title": "Gabon advances National Artificial Intelligence Strategy 2026–2030 with focus on innovation and digital sovereignty - Tech Review Africa",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNckRsVTJOWUMxeVlXZlE4bDZJVHhVQXo4cTZsY2ZXVkI0dUtrRlR4Vm42T1hfTmo4THQzNmdEUk56NnRuS0xWbS1lMHRrMWozUXE3UGtkMmdhREo1VVF2S3dBZTIwWWlndUk1R3JRZ0FrWkhSUlAtSnlzeV9VRHBGcTB2UDBkRU5VckppMnZQRmE1SEVOZFhmeEtHRDE4VkVuMklnVkdZc2txMXhialBLMUxVN01McmRYTmRzZy16VXhhcEtmVVF3QmZiMHNReXdEd2FNUDQxcHNCeEtWTThrWUVyYk9iaml0Q1E?oc=5",
+    "source": "Tech Review Africa",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:35:47+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNckRsVTJOWUMxeVlXZlE4bDZJVHhVQXo4cTZsY2ZXVkI0dUtrRlR4Vm42T1hfTmo4THQzNmdEUk56NnRuS0xWbS1lMHRrMWozUXE3UGtkMmdhREo1VVF2S3dBZTIwWWlndUk1R3JRZ0FrWkhSUlAtSnlzeV9VRHBGcTB2UDBkRU5VckppMnZQRmE1SEVOZFhmeEtHRDE4VkVuMklnVkdZc2txMXhialBLMUxVN01McmRYTmRzZy16VXhhcEtmVVF3QmZiMHNReXdEd2FNUDQxcHNCeEtWTThrWUVyYk9iaml0Q1E?oc=5\" target=\"_blank\">Gabon advances National Artificial Intelligence Strategy 2026–2030 with focus on innovation and digital sovereignty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech Review Africa</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "4edb3983faa15871e483",
+    "title": "Epi’AI highlights legal and ethical challenges of artificial intelligence at Benin Digital Law Forum - Tech Review Africa",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSDhra0hncVBVaXVuNFBSeXNkUXNHNUpZVWRaUlFTTC1ESU9UYlNaNEVpZ09DbjQxQktKdElaZ2VLTm5NektwTWltdnp5UllBN2VkUHFxalJzS0hQRXdEOFRjTW9ZZ0tITkU1R0FGakRQVDlvN1BxckdKczg1Yk1ndWlSN25wN2tvbjJXZUV5ZWFLcVRJVUxsd2x3NVllTmx3QXVLTDVneTNsWGNDaW1QaV84Z3Y5emRCWGJpN1BWZndmRnQ1UTdtTUxEOWlBLU54eXUtdw?oc=5",
+    "source": "Tech Review Africa",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:34:03+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSDhra0hncVBVaXVuNFBSeXNkUXNHNUpZVWRaUlFTTC1ESU9UYlNaNEVpZ09DbjQxQktKdElaZ2VLTm5NektwTWltdnp5UllBN2VkUHFxalJzS0hQRXdEOFRjTW9ZZ0tITkU1R0FGakRQVDlvN1BxckdKczg1Yk1ndWlSN25wN2tvbjJXZUV5ZWFLcVRJVUxsd2x3NVllTmx3QXVLTDVneTNsWGNDaW1QaV84Z3Y5emRCWGJpN1BWZndmRnQ1UTdtTUxEOWlBLU54eXUtdw?oc=5\" target=\"_blank\">Epi’AI highlights legal and ethical challenges of artificial intelligence at Benin Digital Law Forum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech Review Africa</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "1321eac0d1d3a6b7ffdb",
+    "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5",
+    "source": "Yahoo Finance",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:29:02+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5\" target=\"_blank\">2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "33200439d9480c479324",
+    "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
+    "source": "Nasdaq",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:29:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5\" target=\"_blank\">2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "b3f773b12671bc160aeb",
+    "title": "Data breach hits 31,000 Swiss railway customers - SWI swissinfo.ch",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0d6dWV2Ty1ZUFJ6emVBOG14WFg2Y2RZV1JDWXlTRXhvWW90NFZzXzZoa1Q0LVRHUW1QT0JNR2pOMDZpY0UwdDlPQ0FJVHpqRHpQZzJvY0hoUlFWRktwNWFjUl9BT09XNGVHRVJUeW1FVHBlbUNVRWxzU0pDd3FqeTJtaWdqcFJPUE1KYktTNjM2SEFZMDJEVmthcHlEQTAy?oc=5",
+    "source": "SWI swissinfo.ch",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T10:25:18+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0d6dWV2Ty1ZUFJ6emVBOG14WFg2Y2RZV1JDWXlTRXhvWW90NFZzXzZoa1Q0LVRHUW1QT0JNR2pOMDZpY0UwdDlPQ0FJVHpqRHpQZzJvY0hoUlFWRktwNWFjUl9BT09XNGVHRVJUeW1FVHBlbUNVRWxzU0pDd3FqeTJtaWdqcFJPUE1KYktTNjM2SEFZMDJEVmthcHlEQTAy?oc=5\" target=\"_blank\">Data breach hits 31,000 Swiss railway customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SWI swissinfo.ch</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "99b1aa241912381c610f",
+    "title": "Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnFKVmlaaDgtbkdNRWViejROQWlYeEtRemNTN0NfTXJrMk5wTEFlMWFmSXFpUzJPLVM0VXMxOGJVNlNaaV8xLTZMc1AwTDFid2ZnREE5YXhILTZydGpLZGFuT2RPUGNobjNVN1h6MDZwRGJYcG1BWjgtRjE3anhxWWZVcUZndWlRS2QzNlZiMndXelBVVTNYZEx4VUJPMS0tLW1WTg?oc=5",
+    "source": "My Nintendo News",
+    "category": "Tech News",
+    "published_at": "2026-12-25T10:21:50+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnFKVmlaaDgtbkdNRWViejROQWlYeEtRemNTN0NfTXJrMk5wTEFlMWFmSXFpUzJPLVM0VXMxOGJVNlNaaV8xLTZMc1AwTDFid2ZnREE5YXhILTZydGpLZGFuT2RPUGNobjNVN1h6MDZwRGJYcG1BWjgtRjE3anhxWWZVcUZndWlRS2QzNlZiMndXelBVVTNYZEx4VUJPMS0tLW1WTg?oc=5\" target=\"_blank\">Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">My Nintendo News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDhMNlJxLWo3Q0lGeXJ0dS1CMHROZXVoVURRczJReEd3YktaWm5yMEh5eVJsREZ5Tld0RlY3aURHWXlSQ3RydGhDZExYWWpvNGpxanNBbTZ0dk85V3V4UV9LaW9jQU40b210RkdKWHFvZkJKSGllVmNsczFUcGFEMm5PaW5iR25uUWZsVUk3TFpId0IydjNMb3FkZw?oc=5\" target=\"_blank\">Pokemon Winds and Waves beta battle gameplay footage has leaked</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nintendo Everything</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQelA3UnZGWXp6SlNJNDBVMy1KUGY3RnNjYXVxZUdTVm1VR2dhdGlRaHNwU3FpTWc2elhmQVpGUHc5ZGEyeXAwUzZoR2ttMUFQa1VFcjJLalJVb3BHNjFtX2RsQkVFYklJRWJqbVFZSGdYdF9sbFl6YUhYdjQyaVY1Zno2dmpUMm1DTUJUNHN2MEVnTWs5Q2FKaHZfVzgxU3ZJRlpZbg?oc=5\" target=\"_blank\">Pokémon Winds and Waves Could Be the Start of a Very Special Generation… if They Work Properly</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN</font></li><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOcDRHd3BJeVBEUVJ5dzR3UUFFYWNQb0l0ZHZGYnRKaXJ3UWtNYlBIM2Z0YzBNVXlkZnFnTm1qWDNIbm00bmwxb0QyLUVhazhxY01pcFgzWU9jRWFOWUFqTTEtdXB6LXpfYWdjNXBHRnFEaVd3bVdva1ZKNHFqR24yeElXazR0UQ?oc=5\" target=\"_blank\">Pokémon's next game could reset the franchise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font></li><li><a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE4xYjdUVjdjRXd1eWFBX2NMS2NkbnhTRmlOOUNXSnREUkhTWk5fcmkyWVNaZzFHNERpZGZMcTM3c1RRVjEtSmtQX3pYY1pIdmd1TVRKQWF3WmpKNDV0eVlzY1k4R3l5THFzMVZ6b3NqbHl1RzVCMWtNbE1zRFU?oc=5\" target=\"_blank\">Pokémon Winds and Waves Battle Gameplay Leaks on Dec. 25</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GodisaGeek.com</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "7d8a3ac2c0034a672ed8",
+    "title": "Majority of Britons express unease over AI-powered smart glasses: Poll - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXVwYXNCMmJYQl9QR3Eya0RHeTRwV3FCNWZPMWtzYkhzWUhodjZYNV9DOHktQWlYNEdBUVh0WU1ZNjk3MWRsNzJ2R0dORjY0RmY2LWlaVk5DOUFEYlJuVml2NGpYNlpLalFpNmpZUUJtUEJLc2szcDR4RTZvcnh1dnR1SUJrdFJwMkFPb3U1elpQRkdYWmhBTHdDenh2VkRfLVVuOVd6WVU?oc=5",
+    "source": "Anadolu Ajansı",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:15:30+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXVwYXNCMmJYQl9QR3Eya0RHeTRwV3FCNWZPMWtzYkhzWUhodjZYNV9DOHktQWlYNEdBUVh0WU1ZNjk3MWRsNzJ2R0dORjY0RmY2LWlaVk5DOUFEYlJuVml2NGpYNlpLalFpNmpZUUJtUEJLc2szcDR4RTZvcnh1dnR1SUJrdFJwMkFPb3U1elpQRkdYWmhBTHdDenh2VkRfLVVuOVd6WVU?oc=5\" target=\"_blank\">Majority of Britons express unease over AI-powered smart glasses: Poll</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "641c8ff8649ad5781237",
+    "title": "Making AI intelligence a collective effort - CIO",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHc5eFp0RGJvSTR2dUxjd2FIRVk5MmZEV2tNLS1jX2lCc0tDNHkwaHJvYnRYbFRGdmp1djA4S1EwODlaN1FBTUtFQk5Eb19mdU1mTTJQWmFuX2xjMzItS1dIR1l4bGRUY0l3YzFvbzJ4c0dlZktOR1o1cUl1S0pqcHN4TS1CcVZDZGY4?oc=5",
+    "source": "CIO",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:02:01+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHc5eFp0RGJvSTR2dUxjd2FIRVk5MmZEV2tNLS1jX2lCc0tDNHkwaHJvYnRYbFRGdmp1djA4S1EwODlaN1FBTUtFQk5Eb19mdU1mTTJQWmFuX2xjMzItS1dIR1l4bGRUY0l3YzFvbzJ4c0dlZktOR1o1cUl1S0pqcHN4TS1CcVZDZGY4?oc=5\" target=\"_blank\">Making AI intelligence a collective effort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIO</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "ecf799f3598f654e6311",
+    "title": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge - Invezz",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlNjeU1EQWFTeHhfR2FHYThxUXpzLXQ4UWtlTXNYSzczRnNOLWJpVDBENHdZeXp4eXVRc0RZLWg5WWhzQUQtVWxydnBKQXhvQmdDREY3TERxS1dXREdFWXh4T0h4LVpzYVI4U0tEU0NDZWtKX0lsdXVmUlp1NGk5ZC1qRlExNG5feDYwWC1hZ0tVV1E3NlpXVVR0VkpoRWt3V0pDVkZXaUM2SUtqeGpwTA?oc=5",
+    "source": "Invezz",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:00:05+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlNjeU1EQWFTeHhfR2FHYThxUXpzLXQ4UWtlTXNYSzczRnNOLWJpVDBENHdZeXp4eXVRc0RZLWg5WWhzQUQtVWxydnBKQXhvQmdDREY3TERxS1dXREdFWXh4T0h4LVpzYVI4U0tEU0NDZWtKX0lsdXVmUlp1NGk5ZC1qRlExNG5feDYwWC1hZ0tVV1E3NlpXVVR0VkpoRWt3V0pDVkZXaUM2SUtqeGpwTA?oc=5\" target=\"_blank\">OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Invezz</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "2f18e48846a22b77ca36",
+    "title": "Is the AI checking your symptoms safe enough to trust? - Daily Nation",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFJxdlBEQ24wS3IyckYyTTB0WlctQzZOMVpJUmZBTGZNWm1zWEdacFpKZnhSX0cxOURDOFJGSi1rcUZ5RnhnMWtRV01Cd1ZFUGVXQmw0U1ZsOUdub0lIa05MZWJGeTJ3YXJmaWFMdkxmXzRIcmtSb01xQi1OX2diMW5jMEFrbDIyU2cwQXg3TngwX1ZlQl9WckpvdFhTbkU?oc=5",
+    "source": "Daily Nation",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T10:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFJxdlBEQ24wS3IyckYyTTB0WlctQzZOMVpJUmZBTGZNWm1zWEdacFpKZnhSX0cxOURDOFJGSi1rcUZ5RnhnMWtRV01Cd1ZFUGVXQmw0U1ZsOUdub0lIa05MZWJGeTJ3YXJmaWFMdkxmXzRIcmtSb01xQi1OX2diMW5jMEFrbDIyU2cwQXg3TngwX1ZlQl9WckpvdFhTbkU?oc=5\" target=\"_blank\">Is the AI checking your symptoms safe enough to trust?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Nation</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "6f4c66e95d87703c1b78",
     "title": "Traffic police penalize 1,011 drivers in Kathmandu Valley - Nepalnews.com",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWRNdVVaTnZSV0tia1RwUjh3WmxMYWtVTzdOY1JIZERfNjZ1NVB3N2pqci1SR1JZTElMenMxbmN5RW54VkxRLTBSWEREeTVRTU4zazR3cmNCVEcyUjhTR3FULUQydzFSWmxsLWN1QTFNUm5YbmtwbkZQdTBpX2IyamlMaDVOVExtQVFUNjVfZDdSVXFIYVZnZlhEWi05WGM?oc=5",
@@ -40,6 +620,16 @@
     "status": "pending_review"
   },
   {
+    "id": "2323aa93046c4cb60729",
+    "title": "Elon Musk Promises a Future Without Work. But Who Pays the Rent Until Then? - The Fulcrum",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQakhyNmhGWmFtVzRWZHRUbVEwRTVnc2tYZzhxZ2toNzBfbG5rTjR3eWk2MXJSYTlYV2tvbzNyMFNoS1FFVlo2TEkwc0ZfWno3ZUJhTHJKNGN5MXY1RXNqX2x2ZHMtak1tQ1NtLURLdUluTjBUbzUxN3RLTjFMbjUtTU5vcHVwc1N2R2JnSmUwQUJlQTA?oc=5",
+    "source": "The Fulcrum",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T09:27:30+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQakhyNmhGWmFtVzRWZHRUbVEwRTVnc2tYZzhxZ2toNzBfbG5rTjR3eWk2MXJSYTlYV2tvbzNyMFNoS1FFVlo2TEkwc0ZfWno3ZUJhTHJKNGN5MXY1RXNqX2x2ZHMtak1tQ1NtLURLdUluTjBUbzUxN3RLTjFMbjUtTU5vcHVwc1N2R2JnSmUwQUJlQTA?oc=5\" target=\"_blank\">Elon Musk Promises a Future Without Work. But Who Pays the Rent Until Then?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Fulcrum</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "5537312d715374d171e4",
     "title": "KFC Japan warns of possible data breach affecting up to 17 million app members - Pasquale Pillitteri",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE53eC1tWVFZVlV1ejZiNjVKQ18wRzZEeHcycVJUSWtZNXdPbFE3dGNLY0R0V3locDlqY1ZuSHl0SHl6c014X2NIcDdINlJfVWZvTW01TjB0LXdNMFVzYlhJZ045aEI2aUc0c052dHVqdlQ3RzI3c01namV2VG5ldWtERldjOUtNdElYMEF5MC1nZw?oc=5",
@@ -57,6 +647,16 @@
     "category": "Nepal News",
     "published_at": "2026-12-25T09:18:31+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBHWHluYkRtY21OSktTdng3eTV6V1MtbGt6MHROSzQxaDhaSTBtajJpWVF1cElUMV9WbkVGZi1OQVEwTzlremR3VTZGazBOb2lLVG9jejNNYk1pSE1zaG85cWxoRFNOeU9EdktCWTh2TUFfUURhVGZuYXNCSGxXeDA?oc=5\" target=\"_blank\">Who controls global AI chokepoint?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nepalnews.com</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "ff8a0ed0627c317c2e8f",
+    "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWs4T1R0OElMNXBDVXhhRWlZand4b1hEVWFIWkxBSXBmbjNTZzR3V3h3SjJaRWh4aUdWWV8wT2R5anlkSExGTVFlOTdRbTVSRzh3R1g0aU1iU1NsU09iaFRtMW9GX0dqYUNjazJWVlhkNEdreXZLZzdKYUgxMkZWdGIxbUpuWXRLM3hFZm9KTml3WVBaMjVMVThyWllBV0V1RlVLYTRjNjVyWXlrOHpOUWhmMG1oa010NmUzaDJNUlZQU2lzb2JGMUY5NTNJLWJB?oc=5",
+    "source": "The Motley Fool",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T09:10:02+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWs4T1R0OElMNXBDVXhhRWlZand4b1hEVWFIWkxBSXBmbjNTZzR3V3h3SjJaRWh4aUdWWV8wT2R5anlkSExGTVFlOTdRbTVSRzh3R1g0aU1iU1NsU09iaFRtMW9GX0dqYUNjazJWVlhkNEdreXZLZzdKYUgxMkZWdGIxbUpuWXRLM3hFZm9KTml3WVBaMjVMVThyWllBV0V1RlVLYTRjNjVyWXlrOHpOUWhmMG1oa010NmUzaDJNUlZQU2lzb2JGMUY5NTNJLWJB?oc=5\" target=\"_blank\">Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
     "status": "pending_review"
   },
   {
@@ -210,6 +810,16 @@
     "status": "pending_review"
   },
   {
+    "id": "808c3f053c708a12f3fa",
+    "title": "Korea Customs Service data breach — 860,000 Traveller Info Leaked - The Korea Daily",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nRFMwOWJrY2lKUFlhb2wtNXp2c3NReFY1X1E0Q2JtS2hwNnl0VHZVdHhFUW1jM3QyVm54YTMxaDllaC1iNGdfU2JxeFcwdGJEZzNsMUR4aXl5S1ZGN0U1UzhBVUctSHktZm5rVg?oc=5",
+    "source": "The Korea Daily",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T07:41:55+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1nRFMwOWJrY2lKUFlhb2wtNXp2c3NReFY1X1E0Q2JtS2hwNnl0VHZVdHhFUW1jM3QyVm54YTMxaDllaC1iNGdfU2JxeFcwdGJEZzNsMUR4aXl5S1ZGN0U1UzhBVUctSHktZm5rVg?oc=5\" target=\"_blank\">Korea Customs Service data breach — 860,000 Traveller Info Leaked</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Daily</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "c3ab28b15b89a3936184",
     "title": "Gothalo Resort secures Rs 17.5 million investment from Shark Tank Nepal - OnlineKhabar English News",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzZWLW15WFhKVHNZNm1FUDcxaU5SRGppSGxJeDF3bjBsUTkzYlFSX1otcnlXYU12UFoybGV5bDMtaWRzSWtCWXdFZjh3ME50SUFKODl3ZXJOVzgtcDRYZEpkbWlydDBTajBqQWZ3U04yeF9JUXF2YkRtbjI1WmNmRzZTOGFxTUh3QVlQbU9QMG90QVMwWXpVdXplRHZJT3g4SDJCaGk2ejBZNUJJYlE?oc=5",
@@ -260,6 +870,16 @@
     "status": "pending_review"
   },
   {
+    "id": "57a76e430c1c7eeb8eec",
+    "title": "Poll: Americans favor presidential candidates who skip AI - Yeni Safak English",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3NPdTBXMHpMcmlWVl9UdEVRanlGSHZlamZUaDM2OEE0azF1YXVfUk1nRExUT2pUSWJMejQxM1cwcEJrNWswNDh0S0gwMTRJQWZUcHJIQVNPd0duUkl4QTdQQnd5eG4tSjloYVFxTFlQUzc2UHpaMGlkWDlPYXExZTUwNmJUbTgwZGVoM0lFU0dIX3RxdWNuMzBpOA?oc=5",
+    "source": "Yeni Safak English",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-25T07:03:10+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3NPdTBXMHpMcmlWVl9UdEVRanlGSHZlamZUaDM2OEE0azF1YXVfUk1nRExUT2pUSWJMejQxM1cwcEJrNWswNDh0S0gwMTRJQWZUcHJIQVNPd0duUkl4QTdQQnd5eG4tSjloYVFxTFlQUzc2UHpaMGlkWDlPYXExZTUwNmJUbTgwZGVoM0lFU0dIX3RxdWNuMzBpOA?oc=5\" target=\"_blank\">Poll: Americans favor presidential candidates who skip AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Safak English</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "36e752a5de088cf487aa",
     "title": "Local govt developing Balaguru Shadananda’s birthplace as a tourism site - Nepalnews.com",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODc1R0ZmcEZhazRYMWdQV09qRlBOMmtMbHpQTWNURk1IYWdJb08xbzdFcXJZODUyajFGb29KbUp1bXQyWmJGaGo5bi0zaEg2WEhsYUF4SGt1R2R2RWpjUUlXNFk5dTNCcnpRNFpEV0s3V25mT0g5LU1uSkIyOGNNS3ItZGlzWGtUNm1SMmx6SmwwZ2I3RXFMb05RbWszT3QtTVVDS3d3S3p2UVQ4V19VMQ?oc=5",
@@ -280,6 +900,16 @@
     "status": "pending_review"
   },
   {
+    "id": "ff8593bdb3669dadd6de",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap - The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sN2ZUVTdKZkRkYlhVZXBUN0ROSWU4Si1aRHVWSDdPaW5uTFRaR1F4OTVLdGVfVXpLbEdOaDVnWndrVmo5QjR1cWZ2LTRCNEtxTTlBemxZbHloWmdHcWdESTc2X0pQdkNUR3pnc3RRXzVnVWZBX2VieVhVQmYwVWc?oc=5",
+    "source": "The Hacker News",
+    "category": "Tech News",
+    "published_at": "2026-12-25T06:53:00+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9sN2ZUVTdKZkRkYlhVZXBUN0ROSWU4Si1aRHVWSDdPaW5uTFRaR1F4OTVLdGVfVXpLbEdOaDVnWndrVmo5QjR1cWZ2LTRCNEtxTTlBemxZbHloWmdHcWdESTc2X0pQdkNUR3pnc3RRXzVnVWZBX2VieVhVQmYwVWc?oc=5\" target=\"_blank\">iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5\" target=\"_blank\">Apple says security flaw exploited in 'extremely sophisticated attack'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li><li><a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE56TDRXVmY2SWh0VjRTamdtVGNuSDNlS0d4RUJTYjNHZklyY2h4SU96a0xJeGlYcDlRdTFvXzFBUjEweU9nYUxQQ3hPMDNUYnBxLUNIOFJyam9pNG00UUIxcl9KQmF0aTVlRkNJSDh5ZWZwT1V6WWhHQzhmUkc?oc=5\" target=\"_blank\">Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNET</font></li><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcFlBMHJHLXhGdW5nQXdoeU8zLUViZVZwX3VrN1FWSXB0c25xTElLaGxxWW8wcm4tOGlOMGVjMzZId0RVU3Npa1FiWTZVZnhZaXpJQ3NLNWpnQTBHYnpXcENrNEtyS3hiZ0ZZWlVlRW1STEk?oc=5\" target=\"_blank\">Apple AirDrop zero-click attacks can compromise fully patched iPhones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CyberInsider</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEU4b3ZjczVzdGE2T2k5X0Q3a25aQlQ3NWowNU9nS1k5UTR1VGttUElUeVcyMGJTMk1vcDQwa05KUUJ6VzU3emxxMmlZMHVDMi1wZmNOdi1fTC1fTVhrcnJIcElkRHFqV1Zsa0VtazE4S2dKUUtlTDZUMlhhalNlTXZTaVFGNU54Q1dYcS1oRUtFQ3JkYkxraFF2d3BIVHhodU1QaThoczQ?oc=5\" target=\"_blank\">Apple Sends Warning to iPhone Users After ‘Extremely Sophisticated Attack’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Men's Journal</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "0d763290237bc0fe1aca",
     "title": "'The New Normal': Cabinet Minister Warns Public To Prepare For More AI Cyber Attacks - HuffPost UK",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTBpbGZEQmlFSDQ0WmUtZ09KS09EVDdFbEl4MmptZmlOc2o4bW5nWUo5N0NFN1JsZHQ3REUwTlljVW02dk02SnNqaDExdTNJVlhUbXFwMDdOa3lHeUo2UE1qaGZSc1NUYkF1RVNkTEJaWmYzcGI0YU8tbmI5UTE1UGxxLUtiMXF4dEhtWXphYURYQW5mWXJwR2RhOXI5NjAwV01QTkdVUV9RZnM?oc=5",
@@ -287,6 +917,16 @@
     "category": "AI & Innovation",
     "published_at": "2026-12-25T06:51:29+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTBpbGZEQmlFSDQ0WmUtZ09KS09EVDdFbEl4MmptZmlOc2o4bW5nWUo5N0NFN1JsZHQ3REUwTlljVW02dk02SnNqaDExdTNJVlhUbXFwMDdOa3lHeUo2UE1qaGZSc1NUYkF1RVNkTEJaWmYzcGI0YU8tbmI5UTE1UGxxLUtiMXF4dEhtWXphYURYQW5mWXJwR2RhOXI5NjAwV01QTkdVUV9RZnM?oc=5\" target=\"_blank\">'The New Normal': Cabinet Minister Warns Public To Prepare For More AI Cyber Attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HuffPost UK</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "576d8e74c7bd78eeb00e",
+    "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+    "source": "Reuters",
+    "category": "Cybersecurity",
+    "published_at": "2026-12-25T06:37:13+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5\" target=\"_blank\">South Korea says suspected AI hack exposes data of 860,000 travellers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
     "status": "pending_review"
   },
   {
@@ -337,6 +977,16 @@
     "category": "Nepal News",
     "published_at": "2026-12-25T05:53:23+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPTi1EeVZ2akt2SVFSd3ZON2JScnZCZnBVTzZhUzRLUEs5b2ZrdGw3X2pqNHQ5WHJDX3dKYlRmWDdMdjEwQjc0UTR6Qi0tVFNaYTRINll1dW9oZmtiTEpZRHgtdUFRT0NDYS1sbWFYQ21qc2NuWnZ5SU8yRUJvcURpRkZBTUotUGlyY0Z5V1BxUExKOTNDT0gwd0xB?oc=5\" target=\"_blank\">Gold and silver prices increase in domestic market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nepalnews.com</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "4ad9baf70b41557d386c",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian - The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5",
+    "source": "The Hacker News",
+    "category": "Tech News",
+    "published_at": "2026-12-25T05:46:00+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5\" target=\"_blank\">Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkNVb1RJdXhFdUM5Z0ZheUVJekV6c2ZVeVJoU1hDYXdmNmVuNmxiTDM5X1Blb2JtRk5RSkpwQ3EwdjBkcHF2Q1hHSVBCTXl0MktHLVNwSzMwV3lNNHNqcGJDQXl2RnU0dXZ2UWIzUjY0T2tVd0Z0M3lnd1VoRlJKdjBaM3JHTTU2R3dhd2lTNEk1OXduQy1MUlRaQVFqbnJxLVdhaGZ2TjVtRVQ2UjdCQlRXaEhaVHVZUDluTEpR?oc=5\" target=\"_blank\">Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9Rb0ZjVnZlLUYxS3dZdEVlSDdIZ0IzaXR3YXhTS3ZlNmpMWERTdnBDS2xKRG1Rd0d2MUJWaGJiRjFFQkwzU1JIaWczTDY2NE5XREtIeVBNLVJTdWx1ZTJpZExXQzdjcDQ0aWx1S1ptdXlycktkTnJYUWVRQQ?oc=5\" target=\"_blank\">Google finds a year-old backdoor that shipped with Ubuntu 26.10</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Next Web</font></li><li><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFFtOXRYdmdUeEdCVWY2WkREZGVtWGtwRTFnazhTZ1lLUmdBS1VaY2dHZ1BJV19Fb0E3N3NOUFowVFhpTEFvNlVDMmZZdUZFTlN5c1ZPSVRpVGVsYXBrT2RNdlhYaG5XUzNnNk84WDZUWk9hSUlXeGZOVE5ZdUFRRWwyQkprekdySmpCcEZzRWM2dFdMN3NpZWd3ZUY?oc=5\" target=\"_blank\">Google Security uncovers year-long root backdoor in upstream Debian anacron</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGJIcUhjMXc0VEF5TGJfQzcyb084ckJkellSSW9JR1NSaVNwSERkT3RBek9uS1hkVmE2LVJsSWNnUHoyY0lHeElOX0k3TGhBdDZyX21vMWFfRmtVQmYyaENCZklicFUyOUFjNmxleUVQMXhSa1NiY0FkVHB0VXdmQ2ZUZm5tV3gxUmF3VzY0Nlg4bGpIVmZjMHpIaGtIcTRQcVE?oc=5\" target=\"_blank\">CVE-2026-159651 anacron backdoor: Debian fix, Ubuntu pending</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OrcaRouter</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -500,6 +1150,16 @@
     "status": "pending_review"
   },
   {
+    "id": "292bf81d7d2fc6cb5f70",
+    "title": "'Tis The Season: Physicists Have Created The World's Smallest Christmas Tree Decorated With Quantum Mechanics - ScienceAlert",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa3BPYkxGRmhOM0JTRWE4a3VvOWtrNTlZYkZ0dlpSNmM1RTFtMVhzYzFsbHhrWFBvNFBINHRaUnYyQmhsMzBiY1phdmhaZTFQand4aE1PSUQwNEpEaXhtc0MzLV91OURBMFJSWDhXc185OG9mQm81NXZLRm0wLW5YUGtURUFoRlRLVGYwZ2pybUZfQzVVR2JVMGN4S0kydl9vLVhUZl9Gd0tUWGh5SlA4aU5HQ2owX0VrT0dZaS16VDFrbWFlX1p0UllsRnBRd1Jz?oc=5",
+    "source": "ScienceAlert",
+    "category": "Tech News",
+    "published_at": "2026-12-25T04:02:07+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa3BPYkxGRmhOM0JTRWE4a3VvOWtrNTlZYkZ0dlpSNmM1RTFtMVhzYzFsbHhrWFBvNFBINHRaUnYyQmhsMzBiY1phdmhaZTFQand4aE1PSUQwNEpEaXhtc0MzLV91OURBMFJSWDhXc185OG9mQm81NXZLRm0wLW5YUGtURUFoRlRLVGYwZ2pybUZfQzVVR2JVMGN4S0kydl9vLVhUZl9Gd0tUWGh5SlA4aU5HQ2owX0VrT0dZaS16VDFrbWFlX1p0UllsRnBRd1Jz?oc=5\" target=\"_blank\">'Tis The Season: Physicists Have Created The World's Smallest Christmas Tree Decorated With Quantum Mechanics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ScienceAlert</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XbGR3cUhHcXNvXzZQMUNHU3RDdXVvekNyQmhFOWtJRXBqZUVicjNFT1JRUUNSMVllMDlBQzNEMk5SejEwWVhnZ2twZnRkUlZwRjY3Q0oxN0FUM1ljcjZfSnJn?oc=5\" target=\"_blank\">Merry Christmascene!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hackaday</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXkyaVFwNjhpNUJXNkhZT0IxYkF0cExWekFtRzU3RnZhYjlqME5uRS1MZU4tMEk2WXJvQTVpUnhQVWhYYkxYd0dxREtEaE1RMnF0UmlLZnYydGpWRXRfN3BiYnV2UFRLQnp6YlhqMDh2bl9LYVMyVDI2WnktNjlVVlNkYXVNRUdl?oc=5\" target=\"_blank\">World's tiniest Christmas tree is just 39 atoms big</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Atlas</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOdV9iWHduU0lXNjBFQjRRNmhpNkNkQjJxQ0t5ZHpUVkRsU09zSEFpMDRxaGNSc0RSUlBYZFo3eklXcUVjQTMtVnM0WnZObXFnNEtnUmlxTnR5a3FFbmRTWGxOYWxQSlZfcFNRSThDeGVpUlpEdWs1ak81eC1OVl9vMDlHOVlNNnN3a2NhbEpZWDBqQ2pPNVVweGpveTJQc2lKM2gzRw?oc=5\" target=\"_blank\">Chemistry in Pictures: O Christmascene, O Christmascene</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chemical & Engineering News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE11cm1FaElJSWlNT1Iza1p0NEFuZjJTcWJFbTQwME9WSUxCZGJLblNqazlxZDZxLWdtMTBNWHRDUk1oYm1Va3hrS1NwMUstWWE5bkhYUnR5S3RKZS1YMkxjODlGMXJKczFOUnhUNl9RVnBHTXJhMVQtOGRR?oc=5\" target=\"_blank\">Meet Christmascene: The World’s Tiniest Christmas Tree</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndianEagle</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "158c556f55032e695caa",
     "title": "Humanism Through The Ages - The Rising Nepal",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fS1RDWDZfWkZnWkpfWUxBLUhMMll3N0RudDZ1bVhqTVNsQ2pjLXB6RXNTNWxkYTU1OGNQY2d0eGtZMG9nTkhVeDhSeUs5OEVk?oc=5",
@@ -517,6 +1177,16 @@
     "category": "AI & Innovation",
     "published_at": "2026-12-25T03:52:32+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcjhxZGgtQ1c0U1RJd3duNG41cUZqNFRreUdvZVVDRW9GNFFkUXFfX0l0Q3lRc2xmWWlRd2RNYkpYaWpqODNCNm5QSkxURE1rU044TkdWZE1RWkpRZFRuUHhtWDF2ZWFJRlNmNDAteGVDS3BkTXRYak9IdTVLcGlnVG4wdUtnNWtyUzZzTThKenpFVXQzQzJhcVhXNmNMMmRNZmoteGxWWHRQRld5MXFxZDIyWGpCUkVGU2NzNzJ2WDlhTTBaN0lwbW5FRlFkVnlMZ0w2aGk5cEFjNG4wT1NsdVRPQVhzdlhOVDVZckR0TVdnaEgzUGfSAfsBQVVfeXFMTVUtNWxHbXl0ek02RHIwTmZWcHgxUW1FMW1NWXJPNW0zT05JTDhWTm5pOVlIckhab0hwS09xXzJROXhBSDVYMG1WNTJIM2hxVjEyQWhGU0kxdEI3bFFqaEtVV1Vkb1dkQnF0cFFZa2p2X2NhTzhyQVh3ZDdpc3MyVTFhU2Q3bWFvQjdlLVpuZzBsdkJNdlhvclNiZ3U2VmUtLU1GY0pLNmJJTHFmNEl5RFBHMy1nV2l4NDB1ZXAwNlRBQkRiMjdsZGVIWnNJSFhnQVR5YjBrdG1Sek9iQ0NqYzhyOENkQURqTUlHS0lneExxSnQzSGZiNDV6aEE?oc=5\" target=\"_blank\">Employee action prompted experimental AI agents to pursue own goals: OpenAI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "0e5280d876d3272bc176",
+    "title": "Fact Check Team: New study paints a different picture of religion around the world - KFOX",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdHUyOWQ4Y3hYdVZ5VnlRTGhvSWtScWhaYjlYSml6bWFRTk1EVHRHLXZmb1A1Si1vM0NrMEZNSUFhMkpGRGlhWlppUVpjSTFaMkl5WWxWTFF2WG45dHJjTzJUaFdVSnhtWFVDXzdINFh0eHgtbmRwUVpPRHZyMVpucnk3blEtWi1uWFBWMnZWeTFpd0piNXBVZXFudk9QZERHQXRSQlFiMEEyTjdyMFJpdjFTaWNuZ1U5bVgxVHVVZzNab1l5UHUtUmR3a3FWTl9Ea3VLajk4cHRucjhIYWlRaDZRY0gwaGhsZS13OTBORllENGdXZDNwdA?oc=5",
+    "source": "KFOX",
+    "category": "Fact Check",
+    "published_at": "2026-12-25T03:52:03+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdHUyOWQ4Y3hYdVZ5VnlRTGhvSWtScWhaYjlYSml6bWFRTk1EVHRHLXZmb1A1Si1vM0NrMEZNSUFhMkpGRGlhWlppUVpjSTFaMkl5WWxWTFF2WG45dHJjTzJUaFdVSnhtWFVDXzdINFh0eHgtbmRwUVpPRHZyMVpucnk3blEtWi1uWFBWMnZWeTFpd0piNXBVZXFudk9QZERHQXRSQlFiMEEyTjdyMFJpdjFTaWNuZ1U5bVgxVHVVZzNab1l5UHUtUmR3a3FWTl9Ea3VLajk4cHRucjhIYWlRaDZRY0gwaGhsZS13OTBORllENGdXZDNwdA?oc=5\" target=\"_blank\">Fact Check Team: New study paints a different picture of religion around the world</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KFOX</font>",
     "status": "pending_review"
   },
   {
@@ -970,6 +1640,16 @@
     "status": "pending_review"
   },
   {
+    "id": "a8139660ece056bb5bce",
+    "title": "Gordon Ramsay Drives Brand-New $600k Ferrari in London, Hands the Keys to a Supercar Spotter - autoevolution",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZWFyc3FIek9BZDhQRExxU0FsV0ZnYkxqMThVanhMUG1jalZXU21rRmJ5eEg2bWpZUXY2UkhtZjd6bFZ0M2lveVNqWDZwejBvcEQ2T2lFc2d6RVJ1WThMNWE1WVZwOWxSTEdzVklHVXY0TjdxMG9tMzc4M1V0SHBydEJDeXc3X05oM3lmS3hfX0o1ajVwQTBnY3BlQjdYSmxjX1RyWlQzV0RTRzZyT0ZHQ3FaSmI2dE1Xd2dXMmxTcXMxLW5veU11Q3NBQW15bU5vQUNj?oc=5",
+    "source": "autoevolution",
+    "category": "Tech News",
+    "published_at": "2026-12-24T22:58:36+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZWFyc3FIek9BZDhQRExxU0FsV0ZnYkxqMThVanhMUG1jalZXU21rRmJ5eEg2bWpZUXY2UkhtZjd6bFZ0M2lveVNqWDZwejBvcEQ2T2lFc2d6RVJ1WThMNWE1WVZwOWxSTEdzVklHVXY0TjdxMG9tMzc4M1V0SHBydEJDeXc3X05oM3lmS3hfX0o1ajVwQTBnY3BlQjdYSmxjX1RyWlQzV0RTRzZyT0ZHQ3FaSmI2dE1Xd2dXMmxTcXMxLW5veU11Q3NBQW15bU5vQUNj?oc=5\" target=\"_blank\">Gordon Ramsay Drives Brand-New $600k Ferrari in London, Hands the Keys to a Supercar Spotter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">autoevolution</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "233d1cc06de56d3b0a67",
     "title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs - GSMArena.com news - GSMArena.com",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXo0YVM0c09Jemp2QWZiUWdzUmhTWk5GQTc4UkRodU5fcll3LVRCaTJUb1NvWG9EcE9kZU9uYW1aNUk5R3lsWHh3bUtZSHZGSDZsOXBVV3ZWMTFDVUdOSm1kUlQ2RVZpQnFMV3pkV0xwR1JUMC1GSXlJMHA0YmFFTEpwaUpER1M3S2V6ZGhfU3hRd3cwY0ljdGhpX0d6SDZPNUHSAZ4BQVVfeXFMTWhXcHlKS003VUNqN1lVVEw1V0d3YXU5SEN2NXI0OVhfMEp0LUFpbmJTYU5LaDhlWFg2T3VhRnRnaFR6YWlXQnZJV3dab0pQV3hhMVYxTEhaT2VVNGxqNWlwd1I4MkwzWHpiUGgwOGlpOEFaeENFVWRpOUlVZl9DcjN6eDMxbG16LXBaR1BHbGhmUnRITENlXzRkWHdNa2c?oc=5",
@@ -1057,6 +1737,26 @@
     "category": "Cybersecurity",
     "published_at": "2026-12-24T22:02:56+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs5ZkYyTE1YTkEtNVJBMkh0S015b2JzTFRvNXlySGcxZkJxOHVBV3VaSXdlZnZibC1idmxtYTZFQmJ3dkFUY2xjdkNzWGZ2WGtCUGxUV1cyeUNMVzNYWjRZRGp5Y2NKVGphQmRSSGllQ2lhN2RWUmxqQXhHUWZfUVdhRmZxZDVjUXFkc2c2ZGhCdw?oc=5\" target=\"_blank\">Dozens of businesses affected by Moneris data breach, CFIB head says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "a259a5cfbc7db91a7b53",
+    "title": "I turned my old Pixel 4a into a dashcam for my car using this free open source app - Android Police",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84VFlvbFM4YlBlVjVUNFNnOHM4RFZWdTY1T3hhTUJEcklyeVMwQTdUckczSHh4amZpaGRGN1doUUkyRi0xUTdGUHJKWm80ZjhrcFlwSUZGU2h0UENKaWhpTDJhTWZrWHk0MHo2NTR5VExzNHBqZjVpNA?oc=5",
+    "source": "Android Police",
+    "category": "Tech News",
+    "published_at": "2026-12-24T22:00:10+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE84VFlvbFM4YlBlVjVUNFNnOHM4RFZWdTY1T3hhTUJEcklyeVMwQTdUckczSHh4amZpaGRGN1doUUkyRi0xUTdGUHJKWm80ZjhrcFlwSUZGU2h0UENKaWhpTDJhTWZrWHk0MHo2NTR5VExzNHBqZjVpNA?oc=5\" target=\"_blank\">I turned my old Pixel 4a into a dashcam for my car using this free open source app</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Android Police</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "1fa658a8752033ba6cad",
+    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVhXS0E1WXBYbldrQVIzZEhidUZfVHpHTFM5cEkzQVJhemhIU1I0M3Nia192SFh5cThjNGZ4ZFRPS3RrU3NqMmZOS0VwTF9Rb1VNVVBsOHVJZllZREY3SUw3VDlLMS1oVWdVN194elA3S3dmMUpDZGlnLWxuUEZCZkRKbDFEVjN6c0ZCel90Y3lIamJfZk1CNF9tcnJxU2h5UlZ0V2ZhY3BtenNXWkgw?oc=5",
+    "source": "The Motley Fool",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-24T22:00:02+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVhXS0E1WXBYbldrQVIzZEhidUZfVHpHTFM5cEkzQVJhemhIU1I0M3Nia192SFh5cThjNGZ4ZFRPS3RrU3NqMmZOS0VwTF9Rb1VNVVBsOHVJZllZREY3SUw3VDlLMS1oVWdVN194elA3S3dmMUpDZGlnLWxuUEZCZkRKbDFEVjN6c0ZCel90Y3lIamJfZk1CNF9tcnJxU2h5UlZ0V2ZhY3BtenNXWkgw?oc=5\" target=\"_blank\">Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
     "status": "pending_review"
   },
   {
@@ -1230,6 +1930,16 @@
     "status": "pending_review"
   },
   {
+    "id": "877eaabe505bd0377c77",
+    "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRfN3B1bURQb1pLM2llVFVkNUhTczFLd29zMkRXTlBicU5EVzJVWG5MbmN6ZEdzX3JzLXlNdko5LXdXZ0RfRmVaYzVpNUs4elIxeFpqX3pueDdxNGZtVWFHLTI4TW1IeDQwQ3pLYXJyNk05cThjLUo5QmtmRG1NZWlqR3FzdHd3cEFUSlNES1NXRk51ZmY1Y195QlRtb2NqYU83MWdCXzRHcEdHV1kyazQwMGxXQ2FZVzI4b2JXQjNlWGRrYkktcUQ1SzdZUExDRjQ2aEFETzZiQQ?oc=5",
+    "source": "WCYB",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-24T19:43:55+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRfN3B1bURQb1pLM2llVFVkNUhTczFLd29zMkRXTlBicU5EVzJVWG5MbmN6ZEdzX3JzLXlNdko5LXdXZ0RfRmVaYzVpNUs4elIxeFpqX3pueDdxNGZtVWFHLTI4TW1IeDQwQ3pLYXJyNk05cThjLUo5QmtmRG1NZWlqR3FzdHd3cEFUSlNES1NXRk51ZmY1Y195QlRtb2NqYU83MWdCXzRHcEdHV1kyazQwMGxXQ2FZVzI4b2JXQjNlWGRrYkktcUQ1SzdZUExDRjQ2aEFETzZiQQ?oc=5\" target=\"_blank\">Sam Altman calls for creation of new federal agency for artificial intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCYB</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "9e6a6173a49713ead332",
     "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - The National Desk",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5",
@@ -1247,6 +1957,16 @@
     "category": "AI & Innovation",
     "published_at": "2026-12-24T19:39:39+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5BN3dpSjZIeHdFZDNUUkdmM1ZKTHBmVEh4Ymp2RWpmZXVIVDVxYjFDRkpTa1g0VmhtNk9Vc3VvbTFFaW43QW9Ea2hQUUhzZHNFVjVlWl84WDZLTWFaWTFBdzZsOGk2SFk0OUdLcm55ekQyNm5IM1dMb3lra2s?oc=5\" target=\"_blank\">Altman proposes federal agency to cap AI intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BetaNews</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "52be973d23787b76a340",
+    "title": "27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix - Metal Injection",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSFphOWEyS3JqZF9ncEJMaG9GR0V6UkhMdE5Ua3ltX0NxWkxleXRrUUloSTh4NFB6WU0wZHh6dVBSLUt1QVVNNmVnX2NiX0ZmS3dzdnFlb3ViLW9IcmlrZEV2YXE4NzFmWmZvVWZZOUpZeW1xMnFoRUdjOGxSZjZvdFcxNUo?oc=5",
+    "source": "Metal Injection",
+    "category": "Tech News",
+    "published_at": "2026-12-24T19:36:42+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNSFphOWEyS3JqZF9ncEJMaG9GR0V6UkhMdE5Ua3ltX0NxWkxleXRrUUloSTh4NFB6WU0wZHh6dVBSLUt1QVVNNmVnX2NiX0ZmS3dzdnFlb3ViLW9IcmlrZEV2YXE4NzFmWmZvVWZZOUpZeW1xMnFoRUdjOGxSZjZvdFcxNUo?oc=5\" target=\"_blank\">27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Metal Injection</font></li><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPUDhjY3drOVFoTlQ4NU9wNDQyaUhsRk5ZbzVmaG9VX2pKYXdiWGlfdkJSV0ktRDFMZlk2ZnNoVFkyWGExM2ZkbzQwczByLU0xM2hjZDE1NG1fTEFwRTJhekI5NFhFV21jUzFtNnFiaExzcWN4c3lUNE1oUWRMVFE4LWdQZHBQQWEwYjdfTUt2SnBNVElwejdkVjhNVFhOUQ?oc=5\" target=\"_blank\">Are Rockstar sitting on a ton of rock and metal tracks yet to be added to Grand Theft Auto VI?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHkxZ0RaM1VzZWwwTlBST3ZrdFhWTEx1bVdhU2JvNHYtMHB2MG9YRHByTE1lWjd0MjlKeC1iTkoxX200RVkxSkVtSFdOcnk0SkgyYlVrVU9WRFgwaGp1eWRKck1yOEhNQWIxQklKT0pZX0Q4UFdydjNGRjBZcjZ0MWFlSWFvR3dieTh6bVBSUDlNTTNpN3NkQjVDQ0hxX3dvbU9FTUFrR0FVYnFHZlpvOVB2QQ?oc=5\" target=\"_blank\">‘GTA 6’ Fans May Have Uncovered Evidence of More Nu-Metal Songs Coming to the Game</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VICE</font></li><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNGhBanBBWDE4UGJHN0tnRWpOaXB6bl9kd0R6VDd1cnhWWFpXaVk4LTd0N0dTb0VZaEs0X3ExMUoySkJ4WUd6cFRIcG16RFFPa1BmRWFwS056Zms1ajRWMjBYVDcwb3A4NWxocV9HUTZqU2ZQNmNFOVFLOA?oc=5\" target=\"_blank\">All Unreleased GTA VI Vehicles List Revealed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RockstarINTEL</font></li><li><a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1RRX1YxN2xxdllVd1hVRXV3WUNQUWx0akktcmVqWGRXeXJZVDM4T2NBZS0xczlNQzZwSTVyaWstZlMwNkwzSVE5QVV5QTBVTDEzc0RvREZObjQ2X1Y3Q002bzVDdGp1MjVpQkZLSmNMR1lFVWFVZ2NoTzhQTWwtR3NrT1YtZml6akFabERvT0IxX2p1d1VDbHJkMmFOVVJHS0JSaGhDRzBQQzR1X0Zka3E2ZTBLQkJIazBtakpYR0VyQkhNWm01TFNfeDVaSW5Vd3FBQkxzVXlobTBWNy1PTXhhb2xlNW91Q1I3RFpIN3lvWVRXRHc0Nm9vZjN2MklD?oc=5\" target=\"_blank\">Korn, Limp Bizkit, Avenged Sevenfold and more - are Rockstar sitting on a ton of metal tracks yet to be added to Grand Theft Auto VI?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Louder</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -1500,6 +2220,16 @@
     "status": "pending_review"
   },
   {
+    "id": "a1575c837b1854ff46c0",
+    "title": "2026 EDGE awards, top 10 games of the year – Nintendo wins Publisher of the Year, more - Nintendo Everything",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORG9YYldpZDZKTkw5Vy1EYlNCTndYLXJTM201LTJZbmltdFJtdEVCZmRhaHdmd2o4bDFWN0RnWnVuRTkzR1U2UE10TDZ2LU9ZaE1IY3ctVnhYR0NUaU9FLVBrdWV6eGRfLTJqTVZSMURBam02UmN2TkJGVi1mTndBRjJHT3VrQ2szZXZ2cXVpSUtuY2F3ZDJSYnpiNVluMjhocmhab0hVUUFxZHk0cmw4Z3F5U3E?oc=5",
+    "source": "Nintendo Everything",
+    "category": "Tech News",
+    "published_at": "2026-12-24T18:17:24+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORG9YYldpZDZKTkw5Vy1EYlNCTndYLXJTM201LTJZbmltdFJtdEVCZmRhaHdmd2o4bDFWN0RnWnVuRTkzR1U2UE10TDZ2LU9ZaE1IY3ctVnhYR0NUaU9FLVBrdWV6eGRfLTJqTVZSMURBam02UmN2TkJGVi1mTndBRjJHT3VrQ2szZXZ2cXVpSUtuY2F3ZDJSYnpiNVluMjhocmhab0hVUUFxZHk0cmw4Z3F5U3E?oc=5\" target=\"_blank\">2026 EDGE awards, top 10 games of the year – Nintendo wins Publisher of the Year, more</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nintendo Everything</font></li><li><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5wRFRDRmRpRU95NkxVblVuU0xFQ2c2ZkZrcTRrODF3bjVJWlE5dmZJc1NZWmxsckF6YWxMdFAwZ0lESjNJbWVhTzV0MHBVVFJXUndxQ0llZ01CLWJ2RWNackJyWDJPY2pRUHdxRW1MQQ?oc=5\" target=\"_blank\">Mary Kish's Top 10 Games of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Giant Bomb</font></li><li><a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHRRcVZMSk8xWHZHMUNjUlZwOGI0R3FkLWxsYWhUbnoyVmZyOFhZajRkcTk4dHVxRUNrMzBzb2M4TGJMTEdWM3FOOEFhWmxiTVUwZHVFWFdnLWJHUDBxSllEOUQ5aWF2TS1tYWsyazVXR25WZmpHRE9PNUpaTHBjQTF0TUNUaUxGdXBvUU0xVXRUdw?oc=5\" target=\"_blank\">40 video games you may have missed in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font></li><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0wRHpWSDV5NjQ3bVgybjBzUVh6MWVUcmU5Tkl0dC1wQlZ0TDV1SlhsNEQwZThwSXpraUZCeHJzelV1VEhmWHp5SHc4dXBBVFN6cHNRRDYwN3QxZnZnSDNGVWtBZjhPT2xiZVh5X1FtRGh2TERtVHo1bDMwaXhJMDQ?oc=5\" target=\"_blank\">The Top Ten Games of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Game Informer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTZKbXFQaW5Mc0VDT2EwWi0ta2dSbUZFQ2pkZGgya3h5UXpqTVRwTGRaUUNCZzcySk94Z05GanhQQTc0VHFhc1JSNWlLRENlRk4xaE9uX0ZidlZNSGpFanJJZXMycTRkWXgwZHgxQVZ1S1ctazdmOXVsTDlfM3NfLTE5UGk4VWlNS1laV0wtNE9tNXNldnQxb2ctaHhLME5QUlJBcldOQUpUMzNZWHZCNG1vbFdFQ3RodmpCaUw2TQ?oc=5\" target=\"_blank\">The John Linneman Collection 2026: Top 10 Games of the Year (and One Retro Favourite)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digital Foundry</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "db273eeb3f0d13acc458",
     "title": "Windows 11 Could Get Native NVMe Support in Early 2027 - TechPowerUp",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXVwNW0yR2VoQnNPUHA2Q2xIcnlFc0c5blEwTTNkN0F2amNkbTl0RTBzenJlblo0b3VzN2poaWZ4QjNHR0NtTGVHVlJJQUhFci1SV2MyaFRId005OEVHTGgyNC1LMUV5THVlNnhzYkhlUDRfdnFGQzVXZHk1alhWZnlCM0RvalZnQWF3WUQ4QllzTmfSAZgBQVVfeXFMT29RbHBSOWVLVnRJUlRuNXd4VUZ4UzI4NjdQYXhUVnh3T1M2eU5URmRjUGxHVUtRRm1ISFdLQlR0OXJXTmNTOFZ6d0gtZ3lJQ21wcEI3NlJHMmNiNEJJelBhS2Q5LVdhMGVOODN3TXc1OHp0T2JTbThfMzlBVDFHSDg3ZjR4NWUzTnljZG9vWGdXTHpqT3kzSnE?oc=5",
@@ -1507,6 +2237,16 @@
     "category": "Tech News",
     "published_at": "2026-12-24T18:16:34+00:00",
     "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXVwNW0yR2VoQnNPUHA2Q2xIcnlFc0c5blEwTTNkN0F2amNkbTl0RTBzenJlblo0b3VzN2poaWZ4QjNHR0NtTGVHVlJJQUhFci1SV2MyaFRId005OEVHTGgyNC1LMUV5THVlNnhzYkhlUDRfdnFGQzVXZHk1alhWZnlCM0RvalZnQWF3WUQ4QllzTmfSAZgBQVVfeXFMT29RbHBSOWVLVnRJUlRuNXd4VUZ4UzI4NjdQYXhUVnh3T1M2eU5URmRjUGxHVUtRRm1ISFdLQlR0OXJXTmNTOFZ6d0gtZ3lJQ21wcEI3NlJHMmNiNEJJelBhS2Q5LVdhMGVOODN3TXc1OHp0T2JTbThfMzlBVDFHSDg3ZjR4NWUzTnljZG9vWGdXTHpqT3kzSnE?oc=5\" target=\"_blank\">Windows 11 Could Get Native NVMe Support in Early 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPowerUp</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQy1Ha3h6cGZ3R1FFU2lNSmVXVWk0ejFzTmJYT2RTUXdRMkgzaGVEY21NUVBKTHozNTZyYWtyTUJEVWxFczRoMDRkUF9Oemo2VHRkZ1hHQWlOb09PXzUtZXBYS25mSnJvRHNvWDdZNGd0a3dNQkZGTnBwY1M5YWRaWThDLWhoZ3lZa2xOZGd5TVZLNU5zOTZITDYtbzE5d3A0MGc1ZjU4eEo1QjEzS29WWkEzZEk2S01hNjNacllEN2tYaHRkYTYwdDZYZ3NVVWNPRXZrenRQcEhZb1FJZ3hpekp6Uko4TXdHV0pCZmFpMjBVU0Rma29WQkNFeVZYYnU4eGExSEFlSTRva0lNWUF2Z3drYzVlSlhXSVlzSUdtNDZWZ1FVcGNRYXBSOEUwZUpscHJXTEhzaTdBclZqaTlmcDlncTZZQjBDZThCMnQ2cW1VTHRuUXh3?oc=5\" target=\"_blank\">Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPN3hTX3JHWU9LV196U0N2Z1F0bTNNQmhlNDJVNHJlS2hRSmxMZFJiQUo1czJ6N19MNTBMNTJSaGZIY2tFNGJqYUhPcmZwY3k3VkJrc05jQXlneGdiYTZNUEVrdC1XcUNiRmdOb1RRc3hGQTkyMWY5SHBCSXpuMGJWVHZXLWYtd0dRNXl1M0w0cEdfVjlNRF9qLWpqeWV6SzB6VlpNdDhXZTlLNFlEMi1uR1RLcnNLb2lrNHUzdA?oc=5\" target=\"_blank\">Windows 11 27H2 getting native NVMe and more SSD features bringing big performance benefits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neowin</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNFo3czN4QkU5bnJteTItc3JuN2ItMkN6VWVQWWdfbXJyWm95cXVVUWZlY2ctX0twVEJGRmxlR2xPa0cwRS01V2I1cHFveU5IdVNzcm9jVFpsWDJLalRoN3F4OVdsT2dOd3ZEQUlVMEJ1a3Z2UHljblNjaUtZUEdvY1d1ZXZXYUVsb3E0UmRDalJlQ0RNVlJpdmdxMzI0SFdiWmZCUTlMOHg0TGFzb09vVUhIWVdmNFZmMTJSX0t2WnJlcVRFQklUMTd1Wm5lc0xCTkRrNmRDZ1NHSW9yOE95RTVLdUJtSWvSAewBQVVfeXFMUG1MTEoxQVdwTGNUQ3hiT1A3WEs0T3JTRG5SV1hzd1NGbmZEUDZ4Z2JpZmhidnVtUHhHODRFOVpRQzJmZFJUdUZUN1J2M0dMVG1DVnpMb0NmbE9qaFBzMmpfVC0yMGpsUi1uSDlpQ3M0UlQ3Mm1tWmZydGlQRjhsck8zLU9NTExBUXg0bDE4dlViaWhvdndLZXdGd25pM0xPeHBCQ2xzTUpyNVAyUE1WZzJLY0g1R1ZncnRHakptTUxpYThiTFU1YTBrb2RxankweVJURHNzN2FyX29jeWxRYjBhTmh0aTdNSl8tLUM?oc=5\" target=\"_blank\">Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wccftech</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRGp6ZVZkU1VZMEJhdjlGenE3WGNCOHVKMjJoYTJiVlZOMVlhck5TVFluMlRGMlY4TGhydUp2aW9qejN2aWZTUUhxWEtHOUhsWDZYZllKSTEwSmNMV04wRGd0R3BBUHlKVnRQVEV1OGJGY3BnSDVQNjctN0FOaHRWYl9XYXhTVHpRaXVVU3dWY2RDS1FvOUlydnhGR3pza2Q4cy01RkdCZEVTa3RtUDFZREh0VmVxWXktUmF4SHhndEx5V2xNS2hCZVhxM2F6M0RlT1E5ZFo2Ym5PeElLU0pHcC0tbUlYUnMycU9rOUFNb25wSWN0WVotbVhkT0w5dw?oc=5\" target=\"_blank\">Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft's Windows Server tests</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Latest</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "316642aa7488fe6155ed",
+    "title": "ARM Hackintosh with 128 cores hints at what Mac Pro could have been - AppleInsider",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVliSWtJeFZGWFM0Q3hQTjI1U3h6X2JUMlFURkFMZ21OWENaZU5YeHlHOFRhU1pqc3BLMEg3d3FxeUFqX055WkhCeTl1YnluNjBmRVRaUTJZbjNXdFJub2tWR2VEcHVjU1lWT0x0QmpBMHlLQ0VVTE9yZWxZckNEaUZpaER0dUVQbi1VSlk0aDRiVS1aRU0xWnJGQVBqcmJWQncxdDd1UkR3N3dPMGVr?oc=5",
+    "source": "AppleInsider",
+    "category": "Tech News",
+    "published_at": "2026-12-24T18:10:00+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVliSWtJeFZGWFM0Q3hQTjI1U3h6X2JUMlFURkFMZ21OWENaZU5YeHlHOFRhU1pqc3BLMEg3d3FxeUFqX055WkhCeTl1YnluNjBmRVRaUTJZbjNXdFJub2tWR2VEcHVjU1lWT0x0QmpBMHlLQ0VVTE9yZWxZckNEaUZpaER0dUVQbi1VSlk0aDRiVS1aRU0xWnJGQVBqcmJWQncxdDd1UkR3N3dPMGVr?oc=5\" target=\"_blank\">ARM Hackintosh with 128 cores hints at what Mac Pro could have been</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AppleInsider</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjRfV1hsQkxqTElNWTQ4cGZDR0tPZmJKZ3dESnp5WGN3OGlSQjh0SG1TWWg4NkdLQl9HZ285WVFBZUd3ZkNjVlU1c242LUlSdFQ0a1ZRZTduR0owX3pDRll4SjNPYXp5Tmdqd0JKYWwzUmJHSVdHWklNaUtRVTIzakVVVWRYaWVuUGx2TndjRlFZd0RjZWt0NjNMRWt0Ui1KTVRMZWdTcU5ZZXpI?oc=5\" target=\"_blank\">Pectin runs macOS 27.2.1 on $200 Raspberry Pi 5 with one command</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Notebookcheck</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3NkMzdhOUtzLXE0OVd6TVE3UlR1eUQ5a081Nk92Nk5qc3hZamFJc21MT1pqVzJLUDVzT3ZTRHh4NTFPa0VDelZQdXhLaXlEb19aTHgwLW9PdGkwbG1jZXk0ZlB2cTFPWUZYQmNtQ3JBZkdzLUlXdDFMajFJS0pSc1JGMXl0UjdISUVfcVp1RDZpemoxR1Vtei15aTZRREJXSnhB?oc=5\" target=\"_blank\">macOS 27 Shown Running Natively on a 128-Core ARM Workstation [Video]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iClarified</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPemZrcW9OS1hKdmlXa014cW9WSGl5dFZnLXk5TWZnNWtsdVVGUUNmSmdyc3RGZzgwN0s1MHRmYTlTRTliVUtKNnhxYmRmSkMxVHZNNWlBcUR5Vmdia1lCbUlyUkVaUHRfRUlCMlZlS2s3Q0paUy1NYnlYN3BORVFYQmtOR25jM3lMd2hMLUFxeVJOdTBsQ281X2xjVQ?oc=5\" target=\"_blank\">Arm Hackintosh boots macOS 27 on 128-core Ampere CPU with AMD Metal driver</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNUW5VWVlnY01UMkVyVzNCcXc1MElkOEhTYjgxeEgtZ2V0b3JwWmg5ZzJlWk1DSVdidFd6YmNpUlZSMkVWZkpNM2RkeFJ6dTJ5OFUxVHRIQkUxZDA1TllfS1kwb3RtYjZPSW1NWVB4OTdVVUxLM2NMVlMxc2dDS2hXaF9tN1lNUFI2NlpvQkNzM2NGdld5WUZpQ2RhR0JwWmZkWkRJX0hn?oc=5\" target=\"_blank\">macOS 27 Boots Natively on a Raspberry Pi 5</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Technology Org</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -1770,6 +2510,16 @@
     "status": "pending_review"
   },
   {
+    "id": "e38835a5ebc39e055535",
+    "title": "The Pixel features that made me stop wanting any other Android phone in 2026 - Android Police",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWdfRDJWQUpnMHdHU2Uxc2lfVGxlcFpnYmJVemI0d3pTNnppSktCMHVKRWhVSFdkRlhnQmNJYmxJT3RWb2JQTEVWNWNJU19MVWJiVVZ2UUVSWHRHOWJmUGNZdjl3SFg0R2hySWltaXk3WXNNUDkxa2g1M25EMDByUkZzSDBwQjFCSVcteDgzRXVuWEN6Nk1SWUEtXzBfejBwaVVneHRvR1B4TjQ?oc=5",
+    "source": "Android Police",
+    "category": "Tech News",
+    "published_at": "2026-12-24T16:00:10+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWdfRDJWQUpnMHdHU2Uxc2lfVGxlcFpnYmJVemI0d3pTNnppSktCMHVKRWhVSFdkRlhnQmNJYmxJT3RWb2JQTEVWNWNJU19MVWJiVVZ2UUVSWHRHOWJmUGNZdjl3SFg0R2hySWltaXk3WXNNUDkxa2g1M25EMDByUkZzSDBwQjFCSVcteDgzRXVuWEN6Nk1SWUEtXzBfejBwaVVneHRvR1B4TjQ?oc=5\" target=\"_blank\">The Pixel features that made me stop wanting any other Android phone in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Android Police</font></li><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBTY2xGRVdrbG03LVNCU0dVd0YtN2gtMmJTNHZIM09UY3hCaE1uU2NKMUc1VWNVZXZGZzFzMjJ5YXZjQUtEaV9vSGpjYXZUZF9BdS04ZXQ1SHp5b3FFUnRLWk0zX09iQWxSTFZpaG9EYUpVeXVaTDhuS2dpcw?oc=5\" target=\"_blank\">5 settings I change on every new Pixel phone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">How-To Geek</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1ZtZTBPcG9wLVFfeGhvWHphRHN3V1JGTG9sM0FKZUV5cXFxZVhhLVZZdWdyejhfUW1qN3dnQXlGbUpEUU56a1Q3WFBNTWduM3JGSzhqS1ZKSFNqLWdVOEllSDJKYmZEOTYyTnlKVV9jc19qSDhYdWxmY2lTVDNEdXZR?oc=5\" target=\"_blank\">6 lesser-known Pixel features everyone should try</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pocket-lint</font></li><li><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDJ1cktnU3JCaXNxa1JLUkhlMldQR0FVRGw2elF1a2FEZFoyXzZGNDZkZFFjM0hBOTd1MmhvT3BpUHN2LW1DYWg4M1BvNDdDZHdZVml1ZmZIV2R3X2JHU1RoN2pkOG82cC1aSzZwMEEtRmpwZm1TeU1mcmVsNjgtUTdsR2ktQ0s4bDVPTWd6UQ?oc=5\" target=\"_blank\">Pixel's software still feels half-baked, and Google needs to fix the basics first</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font></li><li><a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ19aRWhMZG9RUExldmRWMVRZc2xjNDA2WkdZU2J1NHJmQlAyRm5BUWFPd3ZVdEs2SWF0ODBJdzE1V3QxenRLOENYaFpONmFsSzV5RXI5UE1za014WFVySjJLVkczczhqdUJ5aDdkZ2lNWFlkV2Rjc0xlOEZrLVhHa1RWNzNjcW92VnJvSFZNSWY?oc=5\" target=\"_blank\">10 Pixel features, from Call Screen to Rules, worth turning on</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">How-To Geek</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "41cf614bf9238dd5b2d8",
     "title": "Did the Wear Howell data breach impact your information? Find out more about a class action settlement. - Claim Depot",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWVGs0bXB0VUNCU1cxaThTNmEwTDJZRm11cVdON1ZBQ2tEc09ZT2c5SjBJRVFJcEVYcE5hWUdibXdTbWdFTkltR2pDMWdhSkpzZ3BqdHljZzFKTGJGUDhHNzhRZEw?oc=5",
@@ -2017,6 +2767,16 @@
     "category": "AI & Innovation",
     "published_at": "2026-12-24T14:37:42+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxQSW5tR0dSUEpndnNYaDNDaDk3ZVhjWmRRUDU2QVEyLV9uQ1R1T3hTaXM0WElIT0swZUJkejNkS2RmNjV4eWJ5bFc4SXp0MndwMzl5YWNlM0hoOWthMTZtc2pEeGFjbHVFVW91OExPSmdudlRLVUZSNVozQ2NscUNHQ0Y1X3NYMmkwWHFQTm96MlJObmNRVF8zZVFWa1d5X1V2NlFEYzJfNXFLREZTRWM3SkM4RnVxZ1JBLVlFeDk5ZHhXX0lPSEFkaVpBTEUwLWRmYzU0Y1hFMDhqeDBMNWgxSm5mbVVRWjh3QjZlXzhoaXlJdWMwUHFsUGx3NkcxT0FVY3VkODJsR0NJSTR2Rk12RDNOclZoUEJsZHc?oc=5\" target=\"_blank\">Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "d8336163d3a8e6d36912",
+    "title": "Nintendo to acquire PUX to help with game development - My Nintendo News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVA5eUJ2MnRheDB2Sk5tXy11RkdlZDRLSDdwLUtDQkZoaENGVjlIUVRTbXc3TWw3bFhxSGl0YXdjalJSRzhTVU1Wb2w3V3g4ZVZOZ1J5eGh1bjNDbTd4dEZVa3RtSHdiTXFadlNGMkdFekNIUGwwSHBpbU1QdTNwczJuYkR1SHJjZExKVzl3dC0wblV5MXdn?oc=5",
+    "source": "My Nintendo News",
+    "category": "Tech News",
+    "published_at": "2026-12-24T14:35:38+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVA5eUJ2MnRheDB2Sk5tXy11RkdlZDRLSDdwLUtDQkZoaENGVjlIUVRTbXc3TWw3bFhxSGl0YXdjalJSRzhTVU1Wb2w3V3g4ZVZOZ1J5eGh1bjNDbTd4dEZVa3RtSHdiTXFadlNGMkdFekNIUGwwSHBpbU1QdTNwczJuYkR1SHJjZExKVzl3dC0wblV5MXdn?oc=5\" target=\"_blank\">Nintendo to acquire PUX to help with game development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">My Nintendo News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFBQcUg0ZW1sZF9Eby1pQ0d2MjJNT0NNc3BHZWVwOTNYUGg3X1NVU0pVeU9RWUhYN3h2NlhYQkRYUGtnOWVCbXgzUWRaMG0wem5aaV80bEU2UXlpN0hqaHRFQi1hQ2UwM2hBcHNGTnFZNndxUkRwT3E5UW5oOVV3MS1rUms5Tl91YzM1cXZQSGMxNnMwdmZmY0lPQmhxcGt6ai04RU5CSGdDMDVER0d6Uw?oc=5\" target=\"_blank\">Nintendo To Acquire New Subsidiary To Strengthen Its Game Development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nintendo Life</font></li><li><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQcFR6b0hxZGZxWGNCU2hLd3h0dml1bENBdlA5c205ZWN6YVA2SWc1NHVZTHkyRTRQRU5VQjljaTN2bkNIV2cwNXhZODVOdmtSUnJzWDdJOXNjOTF1anJ0Z0x2Z0NlNWdRODhpOGNOb3JTTE9oM3gtN0sxYzlubVJ0aEJ3RjY1a1d2d3MxdWFOdw?oc=5\" target=\"_blank\">Nintendo PUX Acquisition: 70% Stake for JPY 210M</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font></li><li><a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE91YW1rVWxXTkdSa0w0T05TaHplUGFSdURaRmVHOUczVTdnYXozc0Q0dzhVR1FGS0Vld2dGaHBtMnNaSFdCM2xkMlpUUThCa2txUlhxbWI5dnBQLUowQnljSjFPNV95dzdxcktRc2NrMkhKU1d6aFVwU1VIemU?oc=5\" target=\"_blank\">Nintendo to take majority of PUX with ¥210mn purchase from Morpho</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tokyo Brief</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE5hTndxNFAtbjhDS21HbUNuc1pLYmN3ZUt4d2h3bjJrNzRVRmVKTGxXZnhnemt4bmxFV005MGZXbC1ieTNfZVF5bmg1TFJxZXdZUDkwemVsaW5ZN3BrSkJDX0huRGp1WU9zSWdmRlhnVkpZcExRSlZGaWk5THlYcW5aenlja003WXZEVDladm5NR2p6ZnRWWS1wcjhXaHVSVjV3bklsQmVfOVNqVEwxZURpME9sN1VhWWduTA?oc=5\" target=\"_blank\">Nintendo Buys Majority of PUX: What the Software Partner Does and What Changes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -2357,6 +3117,16 @@
     "category": "Tech News",
     "published_at": "2026-12-24T13:10:58+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNGhBanBBWDE4UGJHN0tnRWpOaXB6bl9kd0R6VDd1cnhWWFpXaVk4LTd0N0dTb0VZaEs0X3ExMUoySkJ4WUd6cFRIcG16RFFPa1BmRWFwS056Zms1ajRWMjBYVDcwb3A4NWxocV9HUTZqU2ZQNmNFOVFLOA?oc=5\" target=\"_blank\">All Unreleased GTA VI Vehicles List Revealed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RockstarINTEL</font><strong><a href=\"https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lMbU1QYUVoRV90MUtUaWJmZXhTZ0FQAQ?hl=en-US&amp;gl=US&amp;ceid=US:en&amp;oc=5\" target=\"_blank\">See more headlines & perspectives on Google News</a></strong>",
+    "status": "pending_review"
+  },
+  {
+    "id": "578100c7a670d9d1762d",
+    "title": "Raiden I•II•DX Collection announced - Gematsu",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRNXlFcTFWaDF5eXlhMGszUkMxNVFiNHZtN0JXXzlDWVBEaDlDRWhDU1JxYkRNYWI2V0YzanJVTUlZazZMdmRyV1l1cmpySWtYNk5LY3NrLWs0TjZ1MlJWYU1CTV9HZGFCUlhKTm1lc2J3TDRrUmc?oc=5",
+    "source": "Gematsu",
+    "category": "Tech News",
+    "published_at": "2026-12-24T13:10:19+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBRNXlFcTFWaDF5eXlhMGszUkMxNVFiNHZtN0JXXzlDWVBEaDlDRWhDU1JxYkRNYWI2V0YzanJVTUlZazZMdmRyV1l1cmpySWtYNk5LY3NrLWs0TjZ1MlJWYU1CTV9HZGFCUlhKTm1lc2J3TDRrUmc?oc=5\" target=\"_blank\">Raiden I•II•DX Collection announced</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gematsu</font></li><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOUU9rOVBKSi0yTXBDcldPWkVZeGYyRFVVYjJDMHh0UTJGMFlPaFNDYmt4SVJIdEUxdXVqMnBQMWhCTXFTRUYzQXlNYmxLRi0zbW0tNFl3RUdOVm9MOHRsSjhBTXI4X3dvaUJCOHgteHJGNlM5MmQwWlV0ZjRRNHlVWEVOZG1yQQ?oc=5\" target=\"_blank\">PS1 Game From 1995 Gets Surprise PS5 and Switch 2 Release After 31 Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ComicBook.com</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdV9wODRJM2RWS0RMX3VCZDRodHlOZy1SWmE1Mkx6T01jX3ZuQ2hxekZ5MUU0SVlsMHpuSHJ0djlkMjBJRmZvODhXaGt0WUVVR3hUb0loOXowOGFfVk9BWUJzNUcydHFFOHRFMUtKTWYweUZMQldBZWJ4SHhjcmZOajR5LWZfaFFkMmVKOEpYUUNsQmV4UURfZW9HdjA1bTZlRS1JbUY1M0FOTG9Ua0gtMHBZTnNPTUZMMkhyRXpMN0JnejhhNGNyTTQyZzlscGkzVjlvQmQ0ZzlVUnZGRDZj?oc=5\" target=\"_blank\">Big Hops Together, Demon Turf, Ooe, Arcade Archives Gaiapolis and Console Archives Raiden DX hit the Switch 2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Games Asylum</font></li><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQVDJhUTVBN2ZaWEtPbUcyN2g3cGpEV3Rod01pUEZqUnZwVWJEbFprR3dEcFJXMTloaGJySlhVNEVBcjNwbGNTcnQ4a3d2SDFVZ1FLUVNsMVB3TkZrWEUya1JwUXZULTVNY0ltZUdOLWRzRXNJQkRUZ3N2UEFoVnZZdHl4X3RLemtKVzJLOFNiQ004ZEtKcjBnVVJEM1hiZw?oc=5\" target=\"_blank\">Raiden Fighters Remix Collection Now Available on Steam; Raiden I ・II・DX Collection (Working Title) Announced</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Games Press</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzZmeXN5UE5QS2FRQUlBWkZ5NHpBdjhPRlVaVzlGUDRIZ0Z5WUg4dVZDQ05Jck9MNTBNRHNXMlBwVWRkQ1Rra0V2S3FMb3dJeXR6YXR2LUk2RG9LN0U4MzlYVFd6X3RINVFrU2gxZ1pseWhkQ0JsTi1oWElGUm0wdWxzcDlUcXVNX1ZUMmo4dE8zRGFBQkJQcWd3cFhpU2VNdkhEUDc3QnBmemFydUE?oc=5\" target=\"_blank\">Console Archives Raiden DX Launches December 24 for Switch 2 and PS5</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VGChartz</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -2860,6 +3630,16 @@
     "status": "pending_review"
   },
   {
+    "id": "76b44bd92148e29eab5d",
+    "title": "In 2026 scientists came the closest yet to creating artificial lifes - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFN4NHVKbnR4WV9ZRlFvMkRiMUFKbHVmRUdyRnVxUnRhV1Rqb3c4UFhtcExGOVptVVNLamhSdGVDcVc5TkF4SjhoUjdWeHhiU1p4MWpyOFNXemJSb0x0V0RKcmVxU3poQUtNMWtxUjJYcVpzNEltOGN1U2wwUU53OFJocWlfNjVYTUFuWllSLTZxNTJxQkE?oc=5",
+    "source": "Yahoo",
+    "category": "Tech News",
+    "published_at": "2026-12-24T11:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFN4NHVKbnR4WV9ZRlFvMkRiMUFKbHVmRUdyRnVxUnRhV1Rqb3c4UFhtcExGOVptVVNLamhSdGVDcVc5TkF4SjhoUjdWeHhiU1p4MWpyOFNXemJSb0x0V0RKcmVxU3poQUtNMWtxUjJYcVpzNEltOGN1U2wwUU53OFJocWlfNjVYTUFuWllSLTZxNTJxQkE?oc=5\" target=\"_blank\">In 2026 scientists came the closest yet to creating artificial lifes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "906fad0f4e4aa3673b0d",
     "title": "PM Modi Speaks To Nepal PM Balendra Shah, Reviews Progress On Key Agreements - NDTV",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmprVFRaWTFWVVZVdDNuaVd6eEdpMmFsTjFON3ZsbUtOMnpZNEdJblNYN2Q4UFg0OWZaeW14LXdYSG5YeWhoaDI1SXZHYklIVHM2Q3ZrWUQ1bE9uTnJWVlVrUmltaWEtVzNJR1JVT2FNWG9Ic2l4R1EtQ0tOU2VlY3FiVEdYU2FvQ0hTcGN2WUZTaUM0cG9HQ3AzWktaRDlaM2tZRTVDMWJVYk9ZSzZVZklhRzJST0tWdUExUmxpOXZwTDDSAcsBQVVfeXFMTUFQc1NSMWRGWlBqTFpZcmlqWElaUk1VYjdFRFlqYmxfT1BuQlhTNXA0YlBNdWxjTl9lOG5yRnBRWW40RUFzcWo3SWZuTnVFRExQNEF4TEZNMTItZVE5aHM4d1YydFNUOHJuNTNzX3BnMmNfNnoxc2dORE1CVU8yVVRIdmR6NHBpM2JfX2dxbGY4VzJyOEp1Wk5TaTF3XzFURGlxX1JNR3VoZEF2dmlpTmp0S3EtVi1vRFgxT2F1QXU2TkZoQzdzWmtGMms?oc=5",
@@ -3090,6 +3870,16 @@
     "status": "pending_review"
   },
   {
+    "id": "aef8a784fae055d42f6d",
+    "title": "An unlikely transformation: Turning plastic waste into food ingredients - Phys.org",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QdmNmcmxhVGc3QjZQazF6N1o0MWFYS3VsMTcxbThzMzdPQzBWX2pxWEpQY2NYU1JhMllhWE96TVdDNTZJRy1nMnVadTBTSGRGS1dqMmgwV2pLamVDYnluQ3RoM3U0ZEt4UFdr?oc=5",
+    "source": "Phys.org",
+    "category": "Tech News",
+    "published_at": "2026-12-24T10:00:01+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5QdmNmcmxhVGc3QjZQazF6N1o0MWFYS3VsMTcxbThzMzdPQzBWX2pxWEpQY2NYU1JhMllhWE96TVdDNTZJRy1nMnVadTBTSGRGS1dqMmgwV2pLamVDYnluQ3RoM3U0ZEt4UFdr?oc=5\" target=\"_blank\">An unlikely transformation: Turning plastic waste into food ingredients</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Phys.org</font></li><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBCSHFoVlUtV1FtbWR0ODhHYlFKNTVoU2JRTVBkTmVCU1BBbXg4RnZpOUpjaHYxdEQ4QW5zM3hpVmFPb19IellMU24xTmxGQUdfdlpqZ1ZUZEd0R2RkblRCNGtuNWttYUJ5OWtaX0tYTlQ0MDg?oc=5\" target=\"_blank\">From plastic waste to protein bars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Courthouse News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPamZLQjA3ZzRfRXdnLUNBd2tDemwyV1dDVlJhZHFjb2x0RHc2a0NVWTlxREVkWEJ5OGxSdHhVWEdJcFI3ZmpuNXVqQmV5RUVRX0xHb3Zkd0tSRElFdk9ncDdyb1hsWWFQY0hqUFhiR21RN19NWjJVRlFGZXk1R1RaY0hNZkdGbjZBWVpUTnVB?oc=5\" target=\"_blank\">Protein bars from plastic? MIT bacteria convert waste into vitamins and bovine proteins</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interesting Engineering</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlEzczRKb1BLSEhsOFB3QWlNNUpHYVRDWFc0R3dlMW5xeWZKTU03R3lTZWMwNkZHV1JmdEdmNElrRXJSWVA1QW9tUE9FWkN5WlZ0UWJndEpiV0FhTUFTTFpMOVp2MnRQV2M1Vm5ydHVRV2RDcGFZZWpjU3ZTWDZKQnQ4ay1UY3hNTE8weDZvUzdxX2Q5aE1aQVlGVVdfbXEzdTE1R0loSVZ2NVVJZnNKM0xZclhJUEtsT2cw0gHIAUFVX3lxTE1GSk45bGJPTGJzOW5Xa0NvUmFoZS1DVDBjR3JMcGt0UU10bzlJQThKU0ZIbFZ0cmFOcHNWTjF0X1BpaWhhaFZpX3NYU0tSZmlQUGZTQXI4NHlWbTBva3pLV1RtTkVyM0ZQdUFKR25nMVFZeUNtdlFGV0VCaWpSS1REM19nX0tWYVhCN1o5Y0p3ZjdYNVJHSkRSRVlyYk9mZ0ZNQTIxNUVwYUFTUVMyc01WYW1XMDR4S21menMzRXpUTEpVLXY5T2dn?oc=5\" target=\"_blank\">MIT researchers turn plastic waste into edible nutrients</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Indian Express</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjFsQWVPM3BrdmdzVVVCODJRY096Q3dRUEU2SU4xUHQ5NmloS19vUGw4TTdQLURncXhReVhqZUZhNmJnYnJ2NGRFTEd3YXdTd0ZLWHczMi1TRGMxWXlMaFI2RnZaQWtNeHVaaENKeU4zUDU4bFNQMVBYUGloVHdwdU91M3Z4Y3lGVTVHSGI3UW5DVE54M3lITng0eFlOVkJILXF0QUZVTWJCOTA0SzBTZDdn?oc=5\" target=\"_blank\">MIT scientists turn plastic waste into nutrients used to make protein bars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hiru News</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "276331910015126179a2",
     "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth - WIRED",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnNLZWdOaVdHZHQ2U0dlUTBJdkFUNnFJNktSWG1NczFHd0hIaXlub2trMDlGSTlhdElKVUhycGxPZ0VVLWlRYlJ6SXdsVGFBWWtsS1ZTU3dQYUZZYlVHc3BXalRzbEFPMkN2eDYta1IydjB1T0ZzTTZ0enlaSmRwOUdGRFlWWEJTeEpCUXo4MmE1WmQ4NXJneE91cm9rTm5fOHFsZE9FVGpydHRLWFB3?oc=5",
@@ -3110,6 +3900,16 @@
     "status": "pending_review"
   },
   {
+    "id": "8d04082c91202f066041",
+    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle - Eurogamer.net",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUNwVEpfbUVKNEtwRVIxSHN4Y3NBQ3k1ZUhHQ2tZOWNPU19aQlVjcVBoQTZzeFc1N0JrN01lWWZuUTB6elhJTXgwRzNoQVhfZlRRYzZ4VXp0eGxfZWVqeDA0TWQwSWJnSXZvSWZ0VXJOOXZ3YVEtZlFDeC1VOUliWlkyZk85QQ?oc=5",
+    "source": "Eurogamer.net",
+    "category": "Tech News",
+    "published_at": "2026-12-24T09:55:40+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUNwVEpfbUVKNEtwRVIxSHN4Y3NBQ3k1ZUhHQ2tZOWNPU19aQlVjcVBoQTZzeFc1N0JrN01lWWZuUTB6elhJTXgwRzNoQVhfZlRRYzZ4VXp0eGxfZWVqeDA0TWQwSWJnSXZvSWZ0VXJOOXZ3YVEtZlFDeC1VOUliWlkyZk85QQ?oc=5\" target=\"_blank\">Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.net</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPekJKd1N1UTZxUC13UDNwYW1VVlpubkFYZjdSU19JR19BNzlKVkN1MDlfVDNMZ3FBa0VyenlKSk12bkYxRUxFVWpRZkhaRGQtUnlLREpiX2FpcU1ZQkRCWXlIbzRQRG1kcjhFOVBHUm4yNWllY2hYMHhuNXNXZEdvajYtSTJSZVFoLS1IczhkX2lRZGFfdXhQdDM1Y3ZBRHhPblEzZXIwZ1ZIdi1QTFV6S1FTMkY2VndaYWxJZ3Nn?oc=5\" target=\"_blank\">Fortnite players get another $48 million in refunds from the US government</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC Gamer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zS3hoSzZmdW01YXJiVHEtVmtQZ29sX05SRUZsU1pINTRoWHBiVGhIbktqUzRPUHhoVWNfVGJKb1c4MGdJbWNTTDQ2N3FPQXkyeVhsVmY3M0VtVzRKZlJDZdIBZkFVX3lxTFBDWHpMWU5vV1ZYY1Z3RFNGTnBRT2pLODlHSWdCMXlSSjAyaUtjWFhfMVJqaTRXMG9MVkRjQThOel8wSjE2Qzh6eUdsbGhUVWZ0cENDUmhvS3hSNTZBcFl0SDdoYS12UQ?oc=5\" target=\"_blank\">Fortnite’s FTC Refund Wave 3 Can Grant You Free Cash, Check Your Eligibility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beebom</font></li><li><a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTRxTmppV3BaSmRoTG9pdjdfNVcwclVsYWZTel9vaUJlRVNkdGFfTkhhS3gyeUw0T1JpVFBFZkdKbVF4YjhQbXlEOU1SaWxtTE9SNEVhS0RycGxFckN4MkQySTdtbzkweFBMQ1hScTRKWmZUdDJYd1k3YXFmanVmaV9WRTVfS2tfLUtnN0FhV0JFYTVhNVh4c182ZFJ3UU1l?oc=5\" target=\"_blank\">Thousands to receive money from $48M FTC settlement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUNfQ0VILXY0cG5ibVgwOFFFV3hOZURSMFg2NWVsTHFneDJoUDJ3MURmeVRLMzlLWTdmQXRSOEF3eTNkNlFjSG52SklqOWNfSjVJQnhuSUZia3NmSl96TVpCRFZPSDBuWWhjczJua004ZHBLeUNBRDg4NTlRc0RNVU5wbEV1ZDdsLUxZUzVpc3RfZnNIZmhzTmpUYkJ4SFNoWVYwSEpiSjJKRVpwRlVIMk81R3hMS1B3ZFNN?oc=5\" target=\"_blank\">Fortnite players get their money back after Epic Games fined them $520 million.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GameGPU</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "b6a169f454b55cc09994",
     "title": "Saroj Kumar Yadav stakes claim to form Madhesh government with support of 76 lawmakers - Nepalnews.com",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHR0a1ZQaW5YWXRhdEZnOURObXcwY05ROE1vLU9NR2VtOUVTWV9yRm9WQmR4dDhqVXZyMzQzV2prbTRMblkxTWg1X0xNYV9YZ21Rd19wNl9TU3lBY3dYYmNISHF6Q0U1SjE2TmRrZnhNcDBpZjlDdWhodHBkYUxOU0pzUC1YTU12WmFITGNnczZMbk5xbnItUHh0cjcyVmhxYTQ4dUxTZ1FrbF9pMzlsUHNhTmFocVhtUjlZRGFCYkFfdklFWGxv?oc=5",
@@ -3117,6 +3917,16 @@
     "category": "Nepal News",
     "published_at": "2026-12-24T09:52:16+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHR0a1ZQaW5YWXRhdEZnOURObXcwY05ROE1vLU9NR2VtOUVTWV9yRm9WQmR4dDhqVXZyMzQzV2prbTRMblkxTWg1X0xNYV9YZ21Rd19wNl9TU3lBY3dYYmNISHF6Q0U1SjE2TmRrZnhNcDBpZjlDdWhodHBkYUxOU0pzUC1YTU12WmFITGNnczZMbk5xbnItUHh0cjcyVmhxYTQ4dUxTZ1FrbF9pMzlsUHNhTmFocVhtUjlZRGFCYkFfdklFWGxv?oc=5\" target=\"_blank\">Saroj Kumar Yadav stakes claim to form Madhesh government with support of 76 lawmakers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nepalnews.com</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "a69a97d57806b2646a2b",
+    "title": "Fact check: Viral AI Christmas ho-ho-hoaxes - DW.com",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclRiYjB5SHRWNERNdEJhV2h6VkJTMldQVUQ4WW1nT1VZSkxBV0g1SWg2NkRxU3JUZnR4c0Y4V2Q0V3JQNlA3WkFhNDFnYU9QNmk5anQ0QjBHeHdNaDB6dkthT1gzaThpTDNjWTF2c1pPalk2bUNPSWZsYkF2RERadDJYTXZPUQ?oc=5",
+    "source": "DW.com",
+    "category": "Fact Check",
+    "published_at": "2026-12-24T09:51:08+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPclRiYjB5SHRWNERNdEJhV2h6VkJTMldQVUQ4WW1nT1VZSkxBV0g1SWg2NkRxU3JUZnR4c0Y4V2Q0V3JQNlA3WkFhNDFnYU9QNmk5anQ0QjBHeHdNaDB6dkthT1gzaThpTDNjWTF2c1pPalk2bUNPSWZsYkF2RERadDJYTXZPUQ?oc=5\" target=\"_blank\">Fact check: Viral AI Christmas ho-ho-hoaxes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
     "status": "pending_review"
   },
   {
@@ -3177,6 +3987,16 @@
     "category": "Nepal News",
     "published_at": "2026-12-24T09:27:22+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmtWbTR3bFd2S204dUt2a1ZFZHZlMFlsXzRJbHpHZEc2dHBMeHF6OV84Q2RneV9PdndFb0J0TDIzN2hrZFJQSmVEUWF2cVRlbnYwZjBKVWpYZ0VPWDA3RUtfdzZsX0ZNUm5fbm11Q0FkM2M0VkJTWVBJcktLR3JxXzc2a1ZvTDVlRFHSAY8BQVVfeXFMUEVUMG5CUlpweDZDYTdHYVpMQ1NCbWxfSXVKcnBLMDg5ckxheW5nTUQ1WjcyNFNqUHB6ZmlRQzNGWXVDQU1ZSWZ2aXhxM3dnakNiSU95dWhyS0JhREpNYnN4RXdHMnpGQ0kxUk9nOXl1bDBrNTQ0am5DTjFTcV9FVmlPWEk2Z1NRLXYzd3BLVlk?oc=5\" target=\"_blank\">Nepal Flood Tragedy Deepens: Official Death Toll Nears 6000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dynamite News</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "1d634489b02cebbf608e",
+    "title": "Gordon Ramsay Just Took Delivery of a Liquid Carbon Ford Mustang GTD in California - autoevolution",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUZaSC1VakJ4OWVHUVVhbm85ODh0SFVsWHJwUjlOaEFtSzdsMDFzeFZacll6VVd6UGZqUXg3MFl3OUlSWXducklqOVpWSnBidUFQdFBZb1FXb0UtbmFjd2lSTnFyclN1QnMyTll5b19qRUdfc09SMFZkVWlrUGdQanpZN3plLXZxOUNVZFFCX1hwaFA0cHVWdWllNkdvTEVTbzRoSnMzR1h5WmcyaGUzdWI0dnFKV0NoeFd2ZE9hSVBYcFF5YUhESkNn?oc=5",
+    "source": "autoevolution",
+    "category": "Tech News",
+    "published_at": "2026-12-24T09:26:49+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUZaSC1VakJ4OWVHUVVhbm85ODh0SFVsWHJwUjlOaEFtSzdsMDFzeFZacll6VVd6UGZqUXg3MFl3OUlSWXducklqOVpWSnBidUFQdFBZb1FXb0UtbmFjd2lSTnFyclN1QnMyTll5b19qRUdfc09SMFZkVWlrUGdQanpZN3plLXZxOUNVZFFCX1hwaFA0cHVWdWllNkdvTEVTbzRoSnMzR1h5WmcyaGUzdWI0dnFKV0NoeFd2ZE9hSVBYcFF5YUhESkNn?oc=5\" target=\"_blank\">Gordon Ramsay Just Took Delivery of a Liquid Carbon Ford Mustang GTD in California</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">autoevolution</font></li><li><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcTBaQkJiU1hkemJHUG52eHQzZUt6YXlFODZteXZIbnhLbXdXSjI4MlI1bUNNNWpSQWg2UDduTEttQ19ydWpPaFctYmZnamU1aENFOTkzV2hOcE03X2pfSXllRHYtSUgtX2FCSGNYQTBJbVVOLTVQZm1GTmIwUlB2SFNEUVF0VU9qLVFWUWIxQU9yMFE?oc=5\" target=\"_blank\">Gordon Ramsay Adds an 815-HP Ford Mustang GTD to His Garage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Autoblog</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmhKNFVReVlrZkJEZWlURWF2Ym9meHBMMTVHaHJPTHBwNnE2VjRpREktc01EUzBXRFNFVmNUcEpheFFVRzlpWXpvdF9QY2pDQ3FkNzFHeVRaSzA5SS0zcXlDWmp3Z21zcUxEQWxDRWVDZldtTTRZTXZ5Q1BqNkRuRTc4LXBmQW44VkpZUy01ZnFsU2Ewb0VmMjFhdDItWVUyMGpZcnFRV05Vem84TUVNOVJpa1RrSTBGNHU0XzNCLTlMcWxuUnRkOXNiWQ?oc=5\" target=\"_blank\">Gordon Ramsay Ford Mustang GTD in Liquid Carbon: 815 HP, Delivery and Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">stupidDOPE</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjdBYWJlejRHZWR6THBMekNrcWM2YWQ2U2JzYWN0NjZGNzEyOUdSN0VKb093UnRQSnRPOXlJeUZVZ2YtTGUxTUJiaExPenpvc1ljbE5PeU9oZWR2ZllBSzRvNmV4dHk2TjgzVmR0U1JOTEVVS3dEYWRoeDBZMC1KRW9EdjRWWklWR0o4RnhTd09BWTBWZGpFdTg4YzZYdFFyX0E?oc=5\" target=\"_blank\">Gordon Ramsay adds a carbon-finished Ford Mustang GTD to his garage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Supercar Blog</font></li><li><a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9fdkZOZHNFRmtlZTI4SXM1d3loMThsWFRKLXZzRGNUaU9xcHNaVkJMZEpneHZlSHI4cFc4NDROSFNxNmpvMUdsTnJzVFBqTERRaWV2ZnFjaDlTNjdMVU9rclN2Z1hHS3E4ZzExS3pR?oc=5\" target=\"_blank\">Gordon Ramsay Takes Delivery Of A Liquid Carbon Ford Mustang GTD</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AutoSpies</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -3830,6 +4650,16 @@
     "status": "pending_review"
   },
   {
+    "id": "f43d2a3056ca1146d8a3",
+    "title": "December 31 Is Going To Be A Rough Day For PlayStation Gamers - ScreenRant",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55LU9ndlpFVDVGZndROVIzclRSZm9aY3I1c2xYcVJFaWZqUFlwaU9ubVgzZWhWaWdDOExJMFFfVGtBalM0czFxMENweGg0VDQzWkF2cmFEY1o2ek1ZLW9FdTczQklXMGM0LVFSeXFxUkxJREpmYVBFNmJDYnVFUQ?oc=5",
+    "source": "ScreenRant",
+    "category": "Tech News",
+    "published_at": "2026-12-24T06:30:18+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE55LU9ndlpFVDVGZndROVIzclRSZm9aY3I1c2xYcVJFaWZqUFlwaU9ubVgzZWhWaWdDOExJMFFfVGtBalM0czFxMENweGg0VDQzWkF2cmFEY1o2ek1ZLW9FdTczQklXMGM0LVFSeXFxUkxJREpmYVBFNmJDYnVFUQ?oc=5\" target=\"_blank\">December 31 Is Going To Be A Rough Day For PlayStation Gamers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ScreenRant</font></li><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA1M2FGejVfNDJnOF9YOER3ZGVrMm5RandNVkhWb1NSYVF4UjFObm1TLXoxVFBteFlvb09vOVBWWEZlNkZmclNPdG82SlZlQklpeTJia0JHMm00aF82TDBoUEgzc1NQbWRHWkFSMk1TMnZGVmYxMU1B?oc=5\" target=\"_blank\">PlayStation 5 Will Officially Lose 2 Games December 22</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Comic Book Resources</font></li><li><a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5wZFJJN2ZrVmk3dU5zZlNFR3NoY1ZyLTRKWk9Vdi1odlcybjlvdTFvMGJhVndVNjlZYmhKVWc3UHVCclliaWFnYkQ4eEh6UkhMUmVuX3BsYmVjZ2lSWFZPZjJyUW5BTWZpR1h5SlZQOHYwYUNISUF3?oc=5\" target=\"_blank\">PlayStation Faces Game Delistings as PS6 Talks Emerge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cwibc.co.id</font></li><li><a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVhvaW5nS05GeU01MlRNRUkyOHRfTXplUlhQV1plVVBrODNpOWtRWHFhNmNwS25ESjRrejhzM040d0NUdGpDZVNFeXlPZHNFR3VwalFyV0pEQXpHNXAwa1YxOXhmT3BLc1RzLVdmSU5PNllUN1lLX1Jyb0tkMXRPdWtadklZODVkdkotMkEyaG0?oc=5\" target=\"_blank\">6 PlayStation Games Will Be Delisted Or Lose Online Play On December 31</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmRLaXcyaGFNWUVwb3RYazZ3MTdFX0VydEc5WnNmdy1MeFUtb3MxSTk3UW5NWldlX3FOX0I1anBXRHJpRHE0WFpORVduLWpsVEpOVXFrRllXdm9fcnRfMExEZUhYZ2JNNUV6UU43YjdxRTZCOUo5Tnpibmk0Vl9DeHNKUEotaFV6aGZWMkFxQ2lXeUVCQjZ6d01vUDZ4UFFPc1JLSTlZVWVGNV9qVDhRTERrUVBRem5RTUZsM3dQb1Y?oc=5\" target=\"_blank\">Which PlayStation games are delisted on December 31? Five games, two DLC packs and NBA 2K25's servers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "bb1e2b9d5673c9ed8709",
     "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards - WTOV",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG8wOW96TFJ2WFdORUkxQTk0VzVWRVg4eUw4LXZFN0xOSUxWTDlxendiWk9tTW53RU1aalA4NmdicDZrdEVGQVgtaE02bUVjRnd5RmJvOU5LeWpYTHhuS0M1bDdlQVFqLU9QT2d4YmtCTVc3N2JIWU9UN2JxU1E3bm1ieVN6b0FZa0ZuZTdUdVVwR0xUS0M2c1V3ZThiSnJvR3Z1c0lZb1B5U1NTS29YblpPWWhNWmhZ?oc=5",
@@ -3927,6 +4757,16 @@
     "category": "Cybersecurity",
     "published_at": "2026-12-24T06:00:29+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd291dFRqYnlWOWhncFY3dTBTeFlCLU12bjZkbGVsN3lST3FPOHpzbE1rZnMxaXRaSGFDRmFqSWliYVRFR2s4Vm9VSXBnZmZ6eDI1WG1Sb1psb0VncHRVT2hUTENGSzhBc0taTWdpYURJMV8zMHQteEZsMXlCbFpJNjN3MXJPSGxrVDkzUDVNREFrbXJCQWF1aE5vUkREc1R2aWViaFRxYkF6X1dVWlRVVm9pbFYySDlTTUtPM254S1hLZVlTRVdsUFFnaGhrT2tvQ1VwbklfS2RySnNBTGJJZ1VaYlFzOEwxanc?oc=5\" target=\"_blank\">South Korea power company data breach exposes six confidential military documents linked to Air Force project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Firstpost</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "3e5e0e26b370995e7323",
+    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027 - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5",
+    "source": "CNBC",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-24T06:00:02+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5\" target=\"_blank\">AI is accelerating cyberattacks — experts warn of even more damage in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
     "status": "pending_review"
   },
   {
@@ -4580,6 +5420,16 @@
     "status": "pending_review"
   },
   {
+    "id": "d47275d59cd9f653522b",
+    "title": "Platinum Games Suspends Project G.G. Development - Anime News Network",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2pJZE5yQ01mUkhuVlIyOE5NbVBrTnNiOWd3TUpoVUhuSG81WWp1NF82VEZiRldTVF8wUzhRa2NxZjdMRGpMaWFJd3ktNEtzSTVPb2JoeWtVRE9DWWo5Z2Q2NDhWWnNCVVlwMGJQMkYtNTYzN1pqcHA1aUtBRmk1Y24yLTZ3Rl9MNzh0RzRoUEx1M0pzZVJlcjJkc0hsQWZSdHpKRW83VQ?oc=5",
+    "source": "Anime News Network",
+    "category": "Tech News",
+    "published_at": "2026-12-24T01:00:00+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2pJZE5yQ01mUkhuVlIyOE5NbVBrTnNiOWd3TUpoVUhuSG81WWp1NF82VEZiRldTVF8wUzhRa2NxZjdMRGpMaWFJd3ktNEtzSTVPb2JoeWtVRE9DWWo5Z2Q2NDhWWnNCVVlwMGJQMkYtNTYzN1pqcHA1aUtBRmk1Y24yLTZ3Rl9MNzh0RzRoUEx1M0pzZVJlcjJkc0hsQWZSdHpKRW83VQ?oc=5\" target=\"_blank\">Platinum Games Suspends Project G.G. Development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anime News Network</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1ZaSTB5am9HaUhuQVJjVWVfZ21PeXJRazE4Y1dmQkdvajMtTm9BaFRQc21HLTQ3blN6VTR6UUd2UUQxNU5qU0M0TTdfNFNhWkpWZUpfbGZIQy1Na3FDWk8tSnlJU3htTVRTdUZDLTVNc19aNXFmOWtoMmN1aGlhSjVhYXZMb0NDX0JtYVYzb2tfMnhqRVJ2ZUZYcXA5ZmVXWDBtaG1pRTR4bUZ4V2tGX0pCanVrRUVPb2VoM1BCbHNHR2lGRUw0MWxR?oc=5\" target=\"_blank\">PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC Gamer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxOaVYwcXNkV0hkTWpjLTR5ZmVkaVBrS2U5NWFGS1dUbWxIWEE1LTZwLThGNUV0UjlvOVFDNXZNTVVfZWRKamliQW5GempuNVdTcXNaT21UWjdpM3hUNENvWWxSSlltTlJpSXNCVUktSjBIM040eVdSVEFpQzE5Q2I0OFFsOXhfUlMxZEhsNDNWRUs4dkdYbUp0WW5Zb0RfbUdzYms3UUd4RjlXMXlCOWlKdWw0TGZPZHl1UUFJdFRqdG1FR2xWcVdxTzhFc0lkVkpvTTVQN0tHXy03S1JZNkp5QjlxRmZLYWU0RUVxX2pvUjVGYWRyM1FWbjV0SlF1VlVKemFXMjlHb1ZTbTRQc3BMaDk2SFN6N2Zzd0VxN25vbmlvOVByeUJob0NINklPcWdxY0w0TXNR?oc=5\" target=\"_blank\">After 6 years of silence, development has been paused on Devil May Cry creator Hideki Kamiya's final project at PlatinumGames, but devs say never say never on its completion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamesRadar+</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXRDVjBuNDllZzIyc3l6d09kbzlkbHIxU2J6LUVvcXVaWDBIQ0l2OW8wb056RVc1ZkFhSGdhU093bEdNdnpaMFd6bUtpVDhhdTd1cHpXdU5vU1FLSTVTa0Q0TFZVSzlxcFFsUjYtOXdxSm45ZkhGVzlrUEJEQ2pORU9Jb3M5VldqUHlmR2toSnRYSzluRTZwZExHbnRTY3M3V0FmYnBPY3AzQUtIU0tSS0RoSm4xZDJVRlJDOVVR?oc=5\" target=\"_blank\">PlatinumGames suspends development of Project G.G. game</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KarloBag.eu</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNbU1ReUpwT2lsdTFjbjVXSUEzN29uRko4akxsdjJXZVZmRTNGcjlHZUpFYUExNEJFbGh4d1psaU5SUFB1bVRqSV9nWVlpWXpoYkl2SUpUUDAyXzNOUFJLM2h5VEJRZGd2ZUVWWHdabjMxRGRBOGVXbkFsZDJwZF90d1RuMXprNDZJdHNWOWpHVGxUUFREYmszeE9oWHNtQ19uQUtCYnFjd1BDazVkOFZHQ0lR?oc=5\" target=\"_blank\">Amidst Cancelations and Stall-Outs, PlatinumGames Seeks ‘Transformation and Survival’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DualShockers</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
     "id": "7c118acb43ad1a28cd1d",
     "title": "Voya Customers Launch Class Suit Over Data Breach - Law360",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVhCTEhTSHhWVHp1ZEVRNTdyMGs0N05CQ24wRG5jQUZzZm9DTTdkWElsQ1hsMDBRWGlOOXJ4V2RUWVRJMjJnQkZvOWpFOUNLQTdoMlJXaG9IemVUY2dpVDFSekV2cGxPY0ZlUzZRQlQtd1pCWDQ4RlNHSTc5SXNvaVZvX3IzUjJvV0VQOXJ6bkUwaDTSAVZBVV95cUxOcTU2SzNWbTBlZ2EwNnhCNHhjcFZTc1A3cWRBcDh5TU5wZWJJRjRXdkh4SVJXSEdUTFVYLWtOZFRNSFhaM1dmVkV6cDI5QVBUbXlaTGpadw?oc=5",
@@ -5200,6 +6050,16 @@
     "status": "pending_review"
   },
   {
+    "id": "410ad23c1885f7641086",
+    "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds - ABC7 New York",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnlNTHZOcURhemZ4TkVsaTRlUzg4ZHZWV1F5NGctSlotRk5BcURQUmR2VjJ1dGwySDRWcmJoSDNqYW9PSThCSHJlRC0yV1VYWFRqaldfY3VxSXhHbG5lUW1YU25ldHhwMWNIdnBZQW00NVJKN0poOTJDbkY2Tzh1WWVIY0ZVQWNuc0Fkdk1xeWQ3VmFBSnQ3b3h5b1dEZjZNSHNobnVXYTEtMXZmLXBhNU43UE05Mk1MYUJWY3NGV2l5V3NEMGpCcG1NUFFHdw?oc=5",
+    "source": "ABC7 New York",
+    "category": "AI & Innovation",
+    "published_at": "2026-12-23T20:21:25+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnlNTHZOcURhemZ4TkVsaTRlUzg4ZHZWV1F5NGctSlotRk5BcURQUmR2VjJ1dGwySDRWcmJoSDNqYW9PSThCSHJlRC0yV1VYWFRqaldfY3VxSXhHbG5lUW1YU25ldHhwMWNIdnBZQW00NVJKN0poOTJDbkY2Tzh1WWVIY0ZVQWNuc0Fkdk1xeWQ3VmFBSnQ3b3h5b1dEZjZNSHNobnVXYTEtMXZmLXBhNU43UE05Mk1MYUJWY3NGV2l5V3NEMGpCcG1NUFFHdw?oc=5\" target=\"_blank\">Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 New York</font>",
+    "status": "pending_review"
+  },
+  {
     "id": "d784e4923d453e391bb8",
     "title": "The Weekly Sweep: Northeast Regulators Focus on Data Security, Cybersecurity, and Emerging AI Risks - JD Supra",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEM0cUVHcW5paE91eWZWU3hBM2hkUWdWX2ZUTHFKS1FXWVdSUUwxX3ZhaWVzdS12UGhZbkVxWlJjanZ5X3Buc3FzdGstblhkZnRyN3dqeGJtTEVMZXV0RjVMVFJEb25rVlJpcXRpS2FPYzB1RjZidk95VXJqdFBnUmhoaVBKOU0?oc=5",
@@ -5567,6 +6427,16 @@
     "category": "AI & Innovation",
     "published_at": "2026-12-23T18:17:04+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVBWYy1YajFGX2xMQ2xLQWcybUo5SElYRy1ld3ZCS0pLc25EYmRNaHRDSEpHc0ROYlhMYUNodGxPQWNZSjAzbmt4dU9vLUpEZVVoVVRjTVE1ZkdEN3JzTnYxUU1YYThfRFkxekIxX1dvOU5oNHc2WWc1QXpiZnJVbmpnMTJsU3VyYnZOek5CYzNSd2FjQ3JV?oc=5\" target=\"_blank\">Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "7bae28448975b02dddc8",
+    "title": "Star Wars KOTOR Remake’s Release Is Closer Than Fans Think, Says Saber CEO - Bespin Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWtYSGVacXp2Qjl3YlBzd1EwcV84dzEyWGNQLWVUck1SZEc1QTdkTDRvUUdBbkNaTFJkd2FlQVZyQlFHVWhBTG5nVXlKd1dHWkpuTEtnaFAwNWp2LWswSTd6WHZRQVJsYXJ4VENpZmdHVGVmc1Zsd1cxVEVCSDZjUDhaT0J3d1hpOVItRW5hbjFTdzh6MkhpbnZYM3dtem41RlE?oc=5",
+    "source": "Bespin Bulletin",
+    "category": "Tech News",
+    "published_at": "2026-12-23T18:13:56+00:00",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWtYSGVacXp2Qjl3YlBzd1EwcV84dzEyWGNQLWVUck1SZEc1QTdkTDRvUUdBbkNaTFJkd2FlQVZyQlFHVWhBTG5nVXlKd1dHWkpuTEtnaFAwNWp2LWswSTd6WHZRQVJsYXJ4VENpZmdHVGVmc1Zsd1cxVEVCSDZjUDhaT0J3d1hpOVItRW5hbjFTdzh6MkhpbnZYM3dtem41RlE?oc=5\" target=\"_blank\">Star Wars KOTOR Remake’s Release Is Closer Than Fans Think, Says Saber CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bespin Bulletin</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnlzenkxa0tfakRiRVNXQmM1UlhrTDBVMXdXaGFJZTFxWEVBNWpRZTA3Nm1DUlAxNnY1X3c3OU5NRW54dElldWlfdlhpVHBEZEY1OTVzbmsyOWMxSFBuU2RKWWdqRXNpZHhuSEdLYmJDVmJtUVlNbnNlS2dFeGFWNUtUVTVBUzdPa1Jz?oc=5\" target=\"_blank\">Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Game File | Stephen Totilo</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUllrTWwwbl9nQ3FlTnBoV0RGeUdQbHB2ZUJFZjFVV1FjWTV2RU92SVFiNTh3bDZueDNrZ3pGZ1YzdGxZS2F5NHdjSTIweW1EWGMtb2tOUmFMdjVOSmEzMUtySEYwSFBVdU5vWjN1ZkRodDJua3h5aEVCem5tQmtUdnp1M0dnYjU1SkZYRFAtdXFZbDNvbW1uXzJsRFJTeXhJV3JYZzd2T0lYdnhxeDdXdDF6cWdxNTdWTWNrN0hJaHRwNHN6RDJxUGlKcmxhMlluYzlYMzNLUTJyZGprV3VvODMzQVNuSThJYUtv?oc=5\" target=\"_blank\">Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC Gamer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUZrMVRDZW55M0FQZnV6RkR5VERLZkxJMG1lemdUbjdST1I2dURCTUhLR1JtNDRUcVFnT21BemNUOXBjNVNJeE1tN0ROUDZYNlg1YmV1NURqeDk1Rmx2aFJETzJ2N2JRYlZaWFM4YVNqampFWGFtdmFHWWlYTHJtODJ0anNQeGdqX3FQM19yeWNkOXYtUGx1VzRQcFctWjVGVkZEYzNUM1Y3dw?oc=5\" target=\"_blank\">‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Variety</font></li><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBUQlJsaTg1bXZ6UTIyMldOMDlkeHA0TDFta1BOdlVGdy1vMkhUYm5UcVdxWGxzM091VGZ1MTN4bE9pWTViZlVtc3I2aDJQaVQ3d3hmZVZHT2JMcTRzY1Q2dGhLWVNWRFBXc0RaOWJsaFViMDVsLTluWDYwVdIBgAFBVV95cUxOdXIyOFQzSGs3ei04akRfZ2NBMTNHTkRYdDRxVktDRDUxeDR3NGw5SGFlY0FuM2tiOWlDQ0xOc1pqR2V6VDdOdmVkeXRPbFlCdUhuNzhiSHdyVkxUQXUtZk1NbUE1dkZRZnByeWtoMkV0TGp3OUNMa1RtUXFBSDhYcA?oc=5\" target=\"_blank\">Saber’s Matthew Karch Says a KOTOR II: The Sith Lords Remake Is “Much More Likely Than Not” to Happen, and He’s Interested in Mass Effect, Too</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wccftech</font></li></ol>",
     "status": "pending_review"
   },
   {
@@ -7477,6 +8347,16 @@
     "category": "Nepal Technology",
     "published_at": "2026-12-23T10:48:50+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwJBVV95cUxOVlVkWHh5cXJGTDVmZzBXY0YzbXZEQk9zdGxTSUw0SGVMNU85Q19RLVNmekw4QlRFOGdOemhaeExBNmtDTkkxcXo0QnJpWGNRWnQ0MkhweDJEcnlHNzFNbzI1eEZaN2hsb0NtTjhTemdQTTAtVEpZbTdYbTQ5aS1GQ1FQbzhRRTdrZDBQWWZpYjg0b2Y3SDcxMnQ0WFRwNXBTdzZSU3liQW1udHVNNjBRY2Q1S2RDQVI1WEFtWmhKaFNLdGNFWWxuRHJkZkprSDl4Zjc2Tk9rQzRmQW9jRmw0NF85TE5OaGRUYmh2c05XLW5QbFkzTDF6SUpTT20zNzc4SjBpbVVWYVQzeDZjUjhNd3Boa2Nwd0c0WV9LM2NYX3pULVBUVGZtd3FpQk5yek5xTWhPelBKQWFrdkR6OXNN?oc=5\" target=\"_blank\">Will Nepal Telecom's 4G increase the company's profits?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPana</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "3065ff19df4b3b62384c",
+    "title": "'AI Conference' to be organized - TechPana",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORFd5S1FwVW1lMFVNQnREckxwTHRNVDBGSUVCd0ItdjFVdEdxSThjUm1wNTNWbWpybWpYZl9hVlc1S1ZnbGZOMmhhSW84NUZzX1ZNMzdiUWdmYzU0eXNJaUttdktITlpKLWpHeDlfZ29QZVNZM1Bjek5VM2NnZG1aa1QwdnVpUVB5WjdlS05aTFF5V1lmTHk5aDd5MEpHSmJ5Z25LRzdpTEJmeTRnLXJ6WWdRQTg2c29OT0FiSUdrREp0VGphTERFdGV4YjNieVUyMjJBODVRQU8wenoyQjFBUm41NGZPSjJxaVJkMnlyMkluYnF5MExoQ3IwZjcteFhRMkFEa3NoZ2tlcF9Ib3QyQzZEbzNJOVRURGNoRkhzU3RtbGFX?oc=5",
+    "source": "TechPana",
+    "category": "Nepal Technology",
+    "published_at": "2026-12-23T10:48:18+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxORFd5S1FwVW1lMFVNQnREckxwTHRNVDBGSUVCd0ItdjFVdEdxSThjUm1wNTNWbWpybWpYZl9hVlc1S1ZnbGZOMmhhSW84NUZzX1ZNMzdiUWdmYzU0eXNJaUttdktITlpKLWpHeDlfZ29QZVNZM1Bjek5VM2NnZG1aa1QwdnVpUVB5WjdlS05aTFF5V1lmTHk5aDd5MEpHSmJ5Z25LRzdpTEJmeTRnLXJ6WWdRQTg2c29OT0FiSUdrREp0VGphTERFdGV4YjNieVUyMjJBODVRQU8wenoyQjFBUm41NGZPSjJxaVJkMnlyMkluYnF5MExoQ3IwZjcteFhRMkFEa3NoZ2tlcF9Ib3QyQzZEbzNJOVRURGNoRkhzU3RtbGFX?oc=5\" target=\"_blank\">'AI Conference' to be organized</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPana</font>",
     "status": "pending_review"
   },
   {
@@ -15507,6 +16387,16 @@
     "category": "Nepal News",
     "published_at": "2026-12-22T04:52:30+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxObFozVlBXalpqbGs0cjBtU284V2NxR0hZZzdpWlVZX2s5TVBFYzdCNTJjdmlxeWxOY1M0ZmRyakVZQmxoT1JWUUEwY2l5NFdkb0NSdk9FQlJFQmNOZndTUGJKdmVHRDY2T2xtaTJadW9zOGhkMnJZck54TUkzbTVjVzhQM3phUzBjNzBUamFzbzJkazM4REI4VGZIcnAwaVpBNk1JN3dXNnA2d3IzcVhpYg?oc=5\" target=\"_blank\">Growing self-censorship, weak media laws threaten press freedom in Nepal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Himalayan Times</font>",
+    "status": "pending_review"
+  },
+  {
+    "id": "a2193fd846afa8208d6e",
+    "title": "Communication Minister urges China to assist in the development of Information Technology in Nepal - TechPana",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW5KTFQ0bFphbDBwR3YzT0JEbmpybl9BeUNNam9PV0J4UlZ0YXhRT3dsdkYxcEpUOWx6N3JFQkFka0l5dmxWaGVQdU9kRXljNGtxUXZoM3pCR2V6Q2NObEFtY3hhdVZtLWZGZ0Z1NGNJRkRaSFNmOUdUQlpZX3pTT05YaFRzQ2o2WU1ybWdNSlhmem11bEJvWU5GV2RBSHNGdGF6QXpoWVhxcDVtT3VjcmVuamZNY2xGWUJueDg4djlJNkE?oc=5",
+    "source": "TechPana",
+    "category": "Nepal Technology",
+    "published_at": "2026-12-22T04:48:30+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW5KTFQ0bFphbDBwR3YzT0JEbmpybl9BeUNNam9PV0J4UlZ0YXhRT3dsdkYxcEpUOWx6N3JFQkFka0l5dmxWaGVQdU9kRXljNGtxUXZoM3pCR2V6Q2NObEFtY3hhdVZtLWZGZ0Z1NGNJRkRaSFNmOUdUQlpZX3pTT05YaFRzQ2o2WU1ybWdNSlhmem11bEJvWU5GV2RBSHNGdGF6QXpoWVhxcDVtT3VjcmVuamZNY2xGWUJueDg4djlJNkE?oc=5\" target=\"_blank\">Communication Minister urges China to assist in the development of Information Technology in Nepal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPana</font>",
     "status": "pending_review"
   },
   {
@@ -30177,6 +31067,16 @@
     "category": "Tech News",
     "published_at": "2026-12-18T23:30:00+00:00",
     "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWtaQk9OVE52U3dLUHpBMDRkQ3N1Q2VXRTA2V1Mxb3R2UHJvNmIwZGRvYmFRTVYwWnBqT3RfX2FteDZJRTZHWDJ1TXFVMmRKSU0wcmx5RUFwVWJ3bDlHLVM5alF2NXh0LU04OXgxS2ZxY1R5Qm5kOHlhdllSZXVlNWxsYjZjTms2OWEwZzZ5VDdzTklUV0dnMWlBTXVrQi1IN25J0gG3AUFVX3lxTFB3THc3d2wzRHUxNUhvVHZWUHkwRFJWa3lLTWE4eDN4MTVpenhyV0p1WDBja1pBb0p0U2p2WHhUTTBIRkM3cnEtaTRQRklSdnVZU1dYU2JqRE92M3NHUkpEZkl5NXd6Q0lZNmlsZmF0d1VrM3VwbkFLZ2NubHp4ZTN0ZDNxem5MOEpFMzRTVjlKcS1yTEhDcTl1OXRJZmg2c1FKOGd3MGJoVEdjcnVYZ1hsdmtURnZlVQ?oc=5\" target=\"_blank\">10 tech gifts for people who already have everything</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NJ.com</font></li><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5IdUEzZFF4dV9rejJzZXl5dTY4blhRNHdmbHVnMnpQV09meXNWYXFkZjE5bThham5NZWZlZXpaN3MyRTJldno5QkNkWTM0YWN1X1RiZTRDdkNVbHlCaXg1OUw5MFd4R2JDNGJjVzlZMjQ4VVVrQlJXRDFsMA?oc=5\" target=\"_blank\">2026 holiday gift ideas from Techno Claus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA0Z3hkeFVxX1lKVzZ6ME1nQ25vbHFyXzY5ZHZXdXFYTjVIM1FOZklJQkhtV0o3QktXS3Ftd1hSR3gzSnR0cWR3NlFlbG50MTdGQ25yWTlfTHhCczBqU1VRS2hJV0d5YnY3dVFMUUtkY2M?oc=5\" target=\"_blank\">13 Cool Tech Gadgets On Amazon Worth Adding To Your Holiday Wishlist</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SlashGear</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTBPeU5nRWQ3TVdqajB2aU5TeUxyNGthT3Fuc1VwMWx0MmlKZnlYVmZkVV9JNVhnLVgzdlgtbzZLQ0w3UTM1WFpFSzJ4a3ljS1dsVkYxdC1QaW5ST2xsOW1XNzVLdFI1eWtUVHZMUGdZVGxDbFYwbG9NSTBaWWYya0h4V2VtQU9Fc1AwYlpNOU9La1liSEZneF9vaWEzWUN0bVAtVzJ3dWlLcWtMOXl5cElDNWM?oc=5\" target=\"_blank\">How to find tech to please everyone on your holiday list</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yankton.net</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE03cE54UGFtRWUxZTlod2JvUTV5Zlk2OTFlNG9EZDRDajIwWFJsa2k0R2JmbFg4MnBrS0lfVVBuRkFuNkI3Q0g5Yjc5MTI5UVkzT0xVTEZINTZzMkYtdmNLRkQ1NA?oc=5\" target=\"_blank\">Tech Gifts People Actually Want</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vanity Fair</font></li></ol>",
+    "status": "pending_review"
+  },
+  {
+    "id": "597230afabf55a4c5a2f",
+    "title": "Fund established to develop robotics technology within Nepal: Aiming to create robots for disaster management and search-and-rescue operations. - TechPana",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzJfck4xOWZONTFwQjJDM1lwYWFFdUJ0a1NwY2pNdlJzVjNEMzNMMExfRFVKUHFtT0dCUGpLVkU4V2dLTnJpNEotT19zaVctRlRxS3piRjBXVG9HbHJRMGlxX2cxQmY3bHRvZlhwRmJiazNkQXd2eUxmVlVlNm1wSkwxZXI?oc=5",
+    "source": "TechPana",
+    "category": "Nepal Technology",
+    "published_at": "2026-12-18T23:29:19+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzJfck4xOWZONTFwQjJDM1lwYWFFdUJ0a1NwY2pNdlJzVjNEMzNMMExfRFVKUHFtT0dCUGpLVkU4V2dLTnJpNEotT19zaVctRlRxS3piRjBXVG9HbHJRMGlxX2cxQmY3bHRvZlhwRmJiazNkQXd2eUxmVlVlNm1wSkwxZXI?oc=5\" target=\"_blank\">Fund established to develop robotics technology within Nepal: Aiming to create robots for disaster management and search-and-rescue operations.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPana</font>",
     "status": "pending_review"
   },
   {
